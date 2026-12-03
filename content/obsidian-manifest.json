@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Obsidian",
-  "noteCount": 159,
-  "assetCount": 558,
+  "noteCount": 160,
+  "assetCount": 561,
   "notes": [
     {
       "sourcePath": "blog/电机设计/电机设计-Ansys-RMxprt参数调整速查.md",
@@ -1116,6 +1116,13 @@
       "title": "自动控制原理：第 10 讲 能观性、结构分解与状态反馈",
       "publishedAt": "2026-11-26",
       "hash": "0b1e970789e4141c0e881f7b63a0e8af576c4795608c771b46385d32101ac072"
+    },
+    {
+      "sourcePath": "blog/自动控制原理/自动控制原理-第11讲-状态反馈设计积分控制与状态观测器-acs11.md",
+      "slug": "自动控制原理-第11讲-状态反馈设计积分控制与状态观测器-acs11",
+      "title": "自动控制原理：第 11 讲 状态反馈设计、积分控制与状态观测器",
+      "publishedAt": "2026-12-03",
+      "hash": "fb973eaf7dc15ab1ae0cd4c9377333f62f1004c195d0e366b0f5c1d425a304d8"
     }
   ]
 }

@@ -372,27 +372,6 @@ html body .pub-footer__tagline {
   text-align: center;
 }
 
-html body .pub-footer__meta {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-end;
-  justify-self: end;
-  gap: 6px 16px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-html body .pub-footer__meta a {
-  color: var(--muted);
-  text-decoration: none;
-}
-
-html body .pub-footer__meta a:hover {
-  color: var(--moss);
-}
-
 @media (max-width: 767px) {
   html body .pub-footer__inner {
     grid-template-columns: 1fr;
@@ -401,8 +380,7 @@ html body .pub-footer__meta a:hover {
     padding: 24px 0 28px;
   }
 
-  html body .pub-footer__brand,
-  html body .pub-footer__meta {
+  html body .pub-footer__brand {
     justify-self: center;
     justify-content: center;
   }

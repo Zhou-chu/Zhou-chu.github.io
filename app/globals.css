@@ -375,38 +375,10 @@ a {
   line-height: var(--leading-body);
 }
 
-.pub-footer__meta {
-  text-align: right;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-}
-
-.pub-footer__meta time {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-}
-
-.pub-footer__meta a {
-  color: var(--muted);
-  text-decoration: none;
-  font-size: var(--text-xs);
-  transition: color 150ms var(--ease-standard);
-}
-
-.pub-footer__meta a:hover {
-  color: var(--moss);
-}
-
 /* Responsive footer */
 @media (max-width: 767px) {
   .pub-footer__inner {
     grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .pub-footer__tagline,
-  .pub-footer__meta {
     text-align: center;
   }
 }
@@ -2167,7 +2139,6 @@ body {
 .pub-footer__brand { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); }
 .pub-footer__brand > span { width: 30px; height: 30px; font-size: 13px; }
 .pub-footer__tagline { font-family: var(--font-display); }
-.pub-footer__meta { gap: 14px; }
 
 /* Make secondary public routes feel like the same paper-and-timber system. */
 .archive-shell,
@@ -2231,7 +2202,7 @@ body {
   .home-quote { padding: 44px 24px; }
 
   .pub-footer__inner { grid-template-columns: 1fr; gap: 16px; padding-block: 36px; text-align: center; }
-  .pub-footer__brand, .pub-footer__meta { justify-content: center; }
+  .pub-footer__brand { justify-content: center; }
 
   .archive-shell,
   .note-shell {

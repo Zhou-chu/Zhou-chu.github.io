@@ -117,7 +117,6 @@
   /* ── Links: underline sweeps in from the left ──────────────────────────── */
   .home-text-link,
   .home-ledger__more,
-  .pub-footer__meta a,
   .note-body a {
     background-image: linear-gradient(currentColor, currentColor);
     background-position: 0 100%;
@@ -128,7 +127,6 @@
 
   .home-text-link:hover,
   .home-ledger__more:hover,
-  .pub-footer__meta a:hover,
   .note-body a:hover {
     background-size: 100% 1px;
   }

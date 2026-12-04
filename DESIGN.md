@@ -334,12 +334,11 @@ Home `/`, Archive `/archive`, Research anchor `#research`), Theme toggle (right)
 
 ### 5.3 Public Footer
 
-**Anatomy:** Brand wordmark (left), Tagline (center), Year + admin link (right).
+**Anatomy:** Brand wordmark (left), tagline (center), and photo credit below.
 
 **Tokens:**
 - Text: `var(--muted)`, font: `var(--font-control)`, size: `var(--text-sm)`.
 - Padding: `var(--space-10) var(--space-4)`.
-- Year: `var(--font-mono)`.
 
 **Tagline:** `静心阅读，深思写作` (Read quietly, write deeply).
 

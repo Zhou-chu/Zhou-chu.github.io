@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 type PublicFooterProps = {
   readonly siteName: string;
   readonly footerMotto: string;
@@ -9,18 +7,15 @@ type PublicFooterProps = {
  * Public footer — server-rendered, driven by site-copy fields.
  *
  * DESIGN.md §5.3:
- * - Brand wordmark (left), Tagline (center), Year + admin link (right)
+ * - Brand wordmark (left), tagline (center), and photo credit below
  * - Text: var(--muted), font: var(--font-control), size: var(--text-sm)
  * - Tagline: from footerMotto site-copy field
- * - Year: var(--font-mono)
  * - Border-top: 1px solid var(--line), background: var(--canvas)
  */
 export function PublicFooter({
   siteName,
   footerMotto,
 }: PublicFooterProps) {
-  const year = new Date().getFullYear();
-
   return (
     <footer className="pub-footer">
       <div className="pub-footer__inner">
@@ -28,12 +23,6 @@ export function PublicFooter({
 
         {/* Tagline — driven by site-copy footerMotto */}
         <p className="pub-footer__tagline">{footerMotto}</p>
-
-        <div className="pub-footer__meta">
-          <time dateTime={String(year)}>{year}</time>
-          <Link href="/rss.xml">RSS</Link>
-          <Link href="/admin">写作后台</Link>
-        </div>
 
         {/* 背景照片署名（CC0 不强制署名，仍注明来源以示尊重） */}
         <a

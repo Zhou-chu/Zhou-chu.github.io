@@ -61,12 +61,13 @@ describe("server-rendered homepage", () => {
     assert.doesNotMatch(html, /Unexpected Application Error/i);
   });
 
-  test("the public footer keeps its links and omits the retired byline", async () => {
+  test("the public footer keeps its branding and photo credits without the retired metadata", async () => {
     const html = await (await render()).text();
     const footer = html.match(/<footer\b[^>]*class="pub-footer"[^>]*>([\s\S]*?)<\/footer>/)?.[1] ?? "";
-    assert.match(footer, /href="\/rss\.xml"/);
-    assert.match(footer, /href="\/admin"/);
-    assert.doesNotMatch(footer, /pub-footer__legal|周川|Built with curiosity/);
+    assert.match(footer, /pub-footer__brand/);
+    assert.match(footer, /pub-footer__tagline/);
+    assert.match(footer, /pub-footer__photo--mono/);
+    assert.doesNotMatch(footer, /<time\b|href="\/(?:rss\.xml|admin)"|周川|Built with curiosity/);
   });
 });
 

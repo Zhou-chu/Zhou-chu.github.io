@@ -2,9 +2,7 @@ import Link from "next/link";
 
 type PublicFooterProps = {
   readonly siteName: string;
-  readonly authorName: string;
   readonly footerMotto: string;
-  readonly footerLegal: string;
 };
 
 /**
@@ -19,9 +17,7 @@ type PublicFooterProps = {
  */
 export function PublicFooter({
   siteName,
-  authorName,
   footerMotto,
-  footerLegal,
 }: PublicFooterProps) {
   const year = new Date().getFullYear();
 
@@ -33,10 +29,8 @@ export function PublicFooter({
         {/* Tagline — driven by site-copy footerMotto */}
         <p className="pub-footer__tagline">{footerMotto}</p>
 
-        {/* Meta: year + admin link, driven by footerLegal */}
         <div className="pub-footer__meta">
           <time dateTime={String(year)}>{year}</time>
-          <span className="pub-footer__legal">{footerLegal}</span>
           <Link href="/rss.xml">RSS</Link>
           <Link href="/admin">写作后台</Link>
         </div>

@@ -179,18 +179,11 @@ describe("Task 11 — site-copy shell mapping", () => {
     assert.ok(true); // pass if reached
   });
 
-  it("PublicFooter receives footerMotto and footerLegal props (or reads copy)", () => {
+  it("the layout passes the configured footer motto to PublicFooter", () => {
     const source = readAppFile("components/PublicFooter.tsx");
-    const hasFooterFields =
-      source.includes("footerMotto") || source.includes("footerLegal");
-    if (!hasFooterFields) {
-      const layoutSource = readAppFile("layout.tsx");
-      const passesCopy =
-        layoutSource.includes("footerMotto") ||
-        layoutSource.includes("footerLegal");
-      assert.ok(passesCopy, "layout must pass footer copy to PublicFooter");
-    }
-    assert.ok(true);
+    const layout = readAppFile("layout.tsx");
+    assert.match(source, /\{footerMotto\}/);
+    assert.match(layout, /<PublicFooter\b[^>]*footerMotto=\{copy\.footerMotto\}/);
   });
 
   it("archive filter section references cFeaturedTitle", () => {

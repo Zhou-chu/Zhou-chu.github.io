@@ -8,6 +8,7 @@
 
 - GitHub 公开仓库 `Zhou-chu/Zhou-chu.github.io` 保存源码、版本历史与已发布文章快照（`content/notes/`）。
 - Cloudflare Workers 运行[正式博客](https://gm-2.zhou-chu.workers.dev)、服务端路由和写作后台。
+- [GitHub Pages](https://zhou-chu.github.io/) 负责把旧地址跳转到正式博客，跳转页由 `pages-redirect/` 发布。
 - Cloudflare D1 保存文章与站点文案。
 - 生产环境必须设置 `ADMIN_EMAILS` 与 `ADMIN_PASSWORD`；设置密码后身份请求头不再被信任。
 

@@ -398,12 +398,6 @@ a {
   color: var(--moss);
 }
 
-.pub-footer__legal {
-  font-family: var(--font-control);
-  font-size: var(--text-xs);
-  color: var(--muted);
-}
-
 /* Responsive footer */
 @media (max-width: 767px) {
   .pub-footer__inner {

@@ -97,9 +97,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
           {/* Semantic public footer */}
           <PublicFooter
             siteName={copy.siteName}
-            authorName={copy.authorName}
             footerMotto={copy.footerMotto}
-            footerLegal={copy.footerLegal}
           />
         </div>
       </body>

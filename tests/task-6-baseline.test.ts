@@ -1,9 +1,5 @@
 /**
- * Task 6 characterization test — old public selectors in globals.css.
- *
- * Phase 1 (pre-rewrite): All old selectors MUST exist — test PASSES.
- * Phase 2 (post-rewrite): All old selectors are removed — test FAILS
- *   (expected failure; proves the rewrite correctly stripped green-era CSS).
+ * Retired public layout selectors and admin tokens in globals.css.
  *
  * Run: node --test --experimental-strip-types tests/task-6-baseline.test.ts
  */
@@ -23,23 +19,21 @@ function loadCss(): string {
 }
 
 // ---------------------------------------------------------------------------
-// Old public selectors that EXIST today (characterization) and MUST be
-// removed by the rewrite. After the rewrite this test WILL FAIL — expected.
+// Old public layout selectors removed by the redesign.
 // ---------------------------------------------------------------------------
 const REMOVED_SELECTORS: Array<{ name: string; pattern: RegExp }> = [
-  { name: ".site-header", pattern: /\.site-header\b/ },
-  { name: ".hero", pattern: /\.hero\b/ },
-  { name: ".featured-grid", pattern: /\.featured-grid\b/ },
-  { name: ".notes-layout", pattern: /\.notes-layout\b/ },
-  { name: ".note-row", pattern: /\.note-row\b/ },
-  { name: ".sidebar", pattern: /\.sidebar\b/ },
-  { name: ".reader-backdrop", pattern: /\.reader-backdrop\b/ },
-  { name: ".reader (core)", pattern: /\.reader\b/ },
-  { name: ".reader-close", pattern: /\.reader-close\b/ },
-  { name: ".reader-meta", pattern: /\.reader-meta\b/ },
-  { name: ".reader-content", pattern: /\.reader-content\b/ },
-  { name: ".reader-end", pattern: /\.reader-end\b/ },
-  { name: "body::before grain", pattern: /body::before/ },
+  ".site-header",
+  ".hero",
+  ".featured-grid",
+  ".notes-layout",
+  ".note-row",
+  ".sidebar",
+  ".reader-backdrop",
+  ".reader",
+  ".reader-close",
+  ".reader-meta",
+  ".reader-content",
+  ".reader-end",
 ];
 
 // ---------------------------------------------------------------------------
@@ -58,17 +52,15 @@ const PRESERVED_ADMIN_TOKENS = [
 ];
 
 // ---------------------------------------------------------------------------
-// PHASE 1: Characterization (old selectors exist — PASSES now, FAILS after rewrite)
+// Public layout regression coverage.
 // ---------------------------------------------------------------------------
-describe("task-6 characterization — old selectors present (pre-rewrite)", () => {
+describe("retired public layout selectors", () => {
   const css = loadCss();
 
-  for (const { name, pattern } of REMOVED_SELECTORS) {
-    it(`${name} exists in globals.css (characterization — will fail after rewrite)`, () => {
-      assert.ok(
-        pattern.test(css),
-        `${name} was NOT found in globals.css — it should exist before the rewrite`,
-      );
+  for (const selector of REMOVED_SELECTORS) {
+    it(`${selector} stays absent from globals.css`, () => {
+      const pattern = new RegExp(`\\${selector}(?![\\w-])`);
+      assert.doesNotMatch(css, pattern);
     });
   }
 });

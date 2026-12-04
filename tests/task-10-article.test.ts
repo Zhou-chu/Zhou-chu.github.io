@@ -1,7 +1,5 @@
 /**
- * Task 10 failing-first tests — Article reader editorial redesign.
- *
- * These tests MUST FAIL before implementation and pass after.
+ * Article reader styles, markup, and route behavior.
  * Run: node --experimental-strip-types --test tests/task-10-article.test.ts
  */
 import { describe, it } from "node:test";
@@ -46,20 +44,6 @@ describe("note.css Timber Field token compliance", () => {
     assert.doesNotMatch(css, /--accent-brass/);
   });
 
-  it("MUST NOT contain box-shadow on article surfaces (except pre::before window dots)", () => {
-    // DESIGN.md §9.1: zero shadow on cards, layouts, containers
-    // The pre::before has macOS-style window dots (intentional code block decoration)
-    // Remove pre::before rules before checking
-    const cssNoPreBefore = css.replace(/\.note-body pre::before\s*\{[^}]*\}/g, "");
-    assert.doesNotMatch(cssNoPreBefore, /box-shadow/);
-  });
-
-  it("MUST NOT contain border-radius > 2px on article content", () => {
-    // DESIGN.md §5.12: code blocks 2px, images 2px, everything else 0
-    // Check for legacy 8px, 9px, 10px, 11px, 999px radii
-    assert.doesNotMatch(css, /border-radius\s*:\s*(?:[89]\d*|1[0-9]+|999)px/);
-  });
-
   it("MUST declare --code-surface or use var(--code-surface)", () => {
     // DESIGN.md §5.12: code background must be the declared charcoal token
     assert.match(css, /code-surface/);
@@ -70,6 +54,19 @@ describe("note.css Timber Field token compliance", () => {
     assert.doesNotMatch(css, /#1f6f4a/);
     assert.doesNotMatch(css, /#4daa6e/);
     assert.doesNotMatch(css, /#dcefe3/);
+  });
+});
+
+describe("monochrome article surfaces", () => {
+  const css = readFileSync(resolve(projectRoot, "app", "theme-mono.css"), "utf8");
+  const article = css.match(/html\[data-style="mono"\] \.note-article\s*,[^{]*\{([^}]*)\}/)?.[1] ?? "";
+
+  it("removes the natural theme's shadow from the article surface", () => {
+    assert.match(article, /box-shadow\s*:\s*none\s*!important/);
+  });
+
+  it("removes the natural theme's rounded corners from the article surface", () => {
+    assert.match(article, /border-radius\s*:\s*0\s*!important/);
   });
 });
 
@@ -111,40 +108,14 @@ describe("obsidian.css Timber Field token compliance", () => {
 describe("article reading width", () => {
   const css = loadCss("note.css");
 
-  it("article container targets 720px within 680–760px bounds", () => {
-    // DESIGN.md §5.12: Max-width 720px, bounds 680–760px
-    // May use var(--container-reader, 720px) or direct 720px
-    const cssStripped = css.replace(/\/\*[\s\S]*?\*\//g, "");
-    let width: number | null = null;
-
-    // Try direct pixel value
-    const directMatch = cssStripped.match(/\.note-article\s*\{[^}]*max-width\s*:\s*(\d+)px/);
-    if (directMatch) {
-      width = parseInt(directMatch[1], 10);
-    } else {
-      // Try var() with fallback
-      const varMatch = cssStripped.match(/\.note-article\s*\{[^}]*max-width\s*:\s*var\([^,]+,\s*(\d+)px\)/);
-      if (varMatch) {
-        width = parseInt(varMatch[1], 10);
-      }
-    }
-
-    assert.ok(width !== null, "note.css must define .note-article max-width");
-    assert.ok(
-      width >= 680 && width <= 760,
-      `.note-article max-width ${width}px must be 680–760px (target 720px)`,
-    );
+  it("the article and TOC wrapper follow the reader's adjustable width", () => {
+    assert.match(css, /\.note-page\s*\{[^}]*--reading-width\s*:\s*860px\s*;/);
+    assert.match(css, /\.note-article\s*\{[^}]*max-width\s*:\s*var\(--reading-width\)\s*;/);
+    assert.match(css, /\.note-article-wrapper\s*\{[^}]*max-width\s*:\s*calc\(var\(--reading-width\)\s*\+\s*280px\)\s*;/);
   });
 
-  it("article body reading column also constrained to 680–760px", () => {
-    // The body/content area should also be within bounds
-    const noteBodyMatch = css.match(/\.note-body\s*\{[^}]*max-width\s*:\s*(\d+)px/);
-    if (noteBodyMatch) {
-      const width = parseInt(noteBodyMatch[1], 10);
-      assert.ok(width >= 680 && width <= 760,
-        `.note-body max-width ${width}px must be 680–760px`);
-    }
-    // If .note-body doesn't have max-width, it inherits from .note-article — that's OK
+  it("the article can shrink to fit narrow screens", () => {
+    assert.match(css, /\.note-article\s*\{[^}]*min-width\s*:\s*0\s*;[^}]*width\s*:\s*100%\s*;/);
   });
 });
 

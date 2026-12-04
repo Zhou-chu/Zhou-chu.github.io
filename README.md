@@ -7,23 +7,27 @@
 ## Hosting model
 
 - GitHub 公开仓库 `Zhou-chu/Zhou-chu.github.io` 保存源码、版本历史与已发布文章快照（`content/notes/`）。
-- Cloudflare Workers 运行博客、服务端路由和写作后台。
+- Cloudflare Workers 运行[正式博客](https://gm-2.zhou-chu.workers.dev)、服务端路由和写作后台。
 - Cloudflare D1 保存文章与站点文案。
 - 生产环境必须设置 `ADMIN_EMAILS` 与 `ADMIN_PASSWORD`；设置密码后身份请求头不再被信任。
 
 ## Prerequisites
 
-- Node.js `>=22.13.0`
+- Node.js `>=22.13.0`，GitHub Actions 使用 Node.js 24。
 
 ## Quick Start
 
 ```bash
-npm install
+npm ci
 npm run dev
 npm run build
 ```
 
-This starter does not use `wrangler.jsonc`.
+## CI/CD
+
+向 `main` 提交或开 Pull Request 时，GitHub Actions 会安装锁定的依赖并运行 `npm test`。`main` 上的测试通过后，Wrangler 部署现有的 `gm-2` Worker，然后检查首页、归档、公开 API 和后台登录页。在 Actions 的 **Blog CI/CD** 中也可以手动重跑 `main` 的部署。
+
+工作流从 GitHub Actions 的 `CLOUDFLARE_API_TOKEN` Secret 和 `CLOUDFLARE_ACCOUNT_ID` Variable 读取部署配置。令牌只授予 `gm-2` 的 Individual Workers Editor 权限。Worker 的生产绑定由 `wrangler.jsonc` 声明，管理员密码和邮箱保存在 Cloudflare Workers Secrets。
 
 ## Included Shape
 

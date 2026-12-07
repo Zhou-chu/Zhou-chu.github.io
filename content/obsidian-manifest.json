@@ -58,7 +58,7 @@
       "slug": "电力电子-第5讲-直流斩波器-dc-dc-pe1l05",
       "title": "电力电子：第 5 讲 DC-DC 变换器（直流斩波器）学习笔记",
       "publishedAt": "2026-10-20",
-      "hash": "c4532a42245cf41b160cd94742bf57a9f89eaa54301e4f677790330ce1aa6264"
+      "hash": "33f75d88015fb5d72b0f5e01776d6ca278050309a09463574effea93034eded9"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-宽禁带功率半导体器件综述-SiC与GaN-wbg01.md",
@@ -156,63 +156,63 @@
       "slug": "piano-theory-roadmap",
       "title": "钢琴入门与乐理：学习地图",
       "publishedAt": "2026-11-10",
-      "hash": "676fa7aabd236b7b8806417f3f90155f5f560b452df3aaec672f2afe3e1ad6fd"
+      "hash": "9d797186227565d99fec5968044adc86522f6eabc82e50629851b9d0b63b8822"
     },
     {
       "sourcePath": "blog/钢琴入门与音乐基础/01 键盘与音名.md",
       "slug": "piano-keyboard-and-note-names",
       "title": "键盘与音名：从 88 个键到八度",
       "publishedAt": "2026-11-10",
-      "hash": "b544d99feb108970596fd9d26cb082724231df077e7daa6c92b65669a62417c8"
+      "hash": "b47bc0b4c34a8d9e471ce254868f8df5b3277650c2bb48f7de3c31710248e303"
     },
     {
       "sourcePath": "blog/钢琴入门与音乐基础/02 五线谱与读谱.md",
       "slug": "staff-and-clefs",
       "title": "五线谱与读谱：谱号、线间与加线",
       "publishedAt": "2026-11-10",
-      "hash": "d0bda99bf2195fc8d9dd25af982e1fcac2a822d1a17149e1b8941450c2088b05"
+      "hash": "110b15582a029ca0ee61ddac68201da0ac24a4d770c3cf2148c4a711f7dfc297"
     },
     {
       "sourcePath": "blog/钢琴入门与音乐基础/03 节奏与节拍.md",
       "slug": "rhythm-and-meter",
       "title": "节奏与节拍：时值、附点、拍号与小节",
       "publishedAt": "2026-11-10",
-      "hash": "db5fd896c2eacdb711d6414888f55cefa1a2f1b5d04630e40712e480a88978e7"
+      "hash": "74924ffb24035ccfa2630d095cf48d941541c5d41c9a86eb540095bc27c22929"
     },
     {
       "sourcePath": "blog/钢琴入门与音乐基础/04 半音全音与音阶.md",
       "slug": "semitone-whole-tone-and-scale",
       "title": "半音、全音与音阶：大调音阶的构造",
       "publishedAt": "2026-11-10",
-      "hash": "fc5811efdf300d5fe6f379dab945fb590fee8a1507f79f5f605409c86676f5e2"
+      "hash": "d0c12f93d547ec7f70fb0dc628eba2baf51bab35cab2485583eafc702352c023"
     },
     {
       "sourcePath": "blog/钢琴入门与音乐基础/05 调号与五度圈.md",
       "slug": "key-signature-and-circle-of-fifths",
       "title": "调号与五度圈：为什么 G 大调有一个升号",
       "publishedAt": "2026-11-10",
-      "hash": "0252c2a3662eb63011740ff8749fee3e6f199a87d9de6d5748f84942d0ffafcb"
+      "hash": "54f4d2ccf89f0685e829cca0e4d83cd7c5875181347d4ab328ba726f95b2e8bb"
     },
     {
       "sourcePath": "blog/钢琴入门与音乐基础/06 音程.md",
       "slug": "intervals",
       "title": "音程：度数、半音数与移调",
       "publishedAt": "2026-11-10",
-      "hash": "1f17cf77499c06f358fc0cca69ba06cb710a4de9161de754d120fb0ea76bb403"
+      "hash": "e35beffe877dfdb7f8b3b9b12495c92ae2c9798a0f0e1d185f1b0bd5a36908fd"
     },
     {
       "sourcePath": "blog/钢琴入门与音乐基础/07 和弦.md",
       "slug": "chords-and-inversions",
       "title": "和弦：三和弦、属七和弦与转位",
       "publishedAt": "2026-11-10",
-      "hash": "832673fcf5be718b0ae7da4d66eb6cde9d70a42e33f27ee0efd701a8c734b9bf"
+      "hash": "0a7196389f4ee9670a6c6c5aa1bb678c2b5a4c861b3cb0fd08de91f4ce5ed205"
     },
     {
       "sourcePath": "blog/钢琴入门与音乐基础/08 力度速度与演奏记号.md",
       "slug": "dynamics-tempo-and-marks",
       "title": "力度、速度与演奏记号",
       "publishedAt": "2026-11-10",
-      "hash": "35257e196af87f36ceb1b33cae583ed1520d864a53c6c48da4ed884f7669e39d"
+      "hash": "3bbe78f84f21e0563b7d593a2626b4c6bd1320b06ead19af58038c5d9f348cd3"
     },
     {
       "sourcePath": "blog/高等电路网络分析/高等电路网络分析-形成网络方程的系统化方法-hcna01.md",
@@ -317,49 +317,49 @@
       "slug": "人工智能的优化方法-第1讲-优化问题建模与lasso-opt1l01",
       "title": "人工智能的优化方法：第 1 讲 优化问题建模、压缩感知与收敛速度",
       "publishedAt": "2026-11-05",
-      "hash": "195f37398bcfd034669be50d6dfd6c07a4be757bda2ad570b4b911a7449bd854"
+      "hash": "1d360896055c80588513fa59ffe3eb4fe02e7d0c67f263f2961f603a1cdd5aa1"
     },
     {
       "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第2讲-凸集理论与分离定理-opt1l02.md",
       "slug": "人工智能的优化方法-第2讲-凸集理论与分离定理-opt1l02",
       "title": "人工智能的优化方法：第 2 讲 凸集理论与分离定理",
       "publishedAt": "2026-11-05",
-      "hash": "ba6ea977a5d587d1055be133e93a01d7e081ea7304aebfd38a32ac9fc2593390"
+      "hash": "0c3b70d3a79451e3598530a03c63742b92886ce6bcc134538c3519579c050cc4"
     },
     {
       "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第3讲-凸函数基础-opt1l03.md",
       "slug": "人工智能的优化方法-第3讲-凸函数基础-opt1l03",
       "title": "人工智能的优化方法：第 3 讲 凸函数基础",
       "publishedAt": "2026-11-05",
-      "hash": "e2715723aab180d045dff1630a7259c7a2611fb8db9c4664a04e4cd8845c3d8e"
+      "hash": "7e5d0093fbb37ed38262d92a383b349928a6ee27509cdcc12ffd2a76d24ac1c3"
     },
     {
       "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第4讲-光滑性与次微分-opt1l04.md",
       "slug": "人工智能的优化方法-第4讲-光滑性与次微分-opt1l04",
       "title": "人工智能的优化方法：第 4 讲 函数光滑性与次微分理论",
       "publishedAt": "2026-11-08",
-      "hash": "a5271165de0f2cee71ce79e59a5e46183889b93dd460b00aa3fee08759ce9b1e"
+      "hash": "3338acce13fca6351b53b6c4975b986920d6b0c89c9a978bfca3d3b5c37f981f"
     },
     {
       "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第5讲-邻近算子与共轭函数-opt1l05.md",
       "slug": "人工智能的优化方法-第5讲-邻近算子与共轭函数-opt1l05",
       "title": "人工智能的优化方法：第 5 讲 邻近算子与共轭函数",
       "publishedAt": "2026-11-08",
-      "hash": "38a575dcb1457c2028ecaff46e6a59ece31d5da7b6c536ed9b270eb82b65a248"
+      "hash": "767ea1d8db5fb5680256d3bd193b7a5eebe7f7af1ab1ac9b93682fae8f2ae551"
     },
     {
       "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第6讲-对偶理论基础-opt1l06.md",
       "slug": "人工智能的优化方法-第6讲-对偶理论基础-opt1l06",
       "title": "人工智能的优化方法：第 6 讲 对偶理论基础",
       "publishedAt": "2026-11-08",
-      "hash": "9cfed9b07c5c79f00189908d3c49399ca5fcca86227a3e1666de7a36df79ec93"
+      "hash": "a91cbf34d793cd6964bb1f1ed294cc38bac941f738d9c17bd89de969b69466cf"
     },
     {
       "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第7讲-最优性条件-opt1l07.md",
       "slug": "人工智能的优化方法-第7讲-最优性条件-opt1l07",
       "title": "人工智能的优化方法：第 7 讲 最优性条件",
       "publishedAt": "2026-11-08",
-      "hash": "82a432ac546394e16bdc9c44e78db08c5a6a20e8f07af1ffdb0eaa3459bfee90"
+      "hash": "cdba61bd613f790a56580ce9ec5f824e3980619b9e2a5568dd14c18b7529d1b0"
     },
     {
       "sourcePath": "blog/人工智能的优化方法/chapter-1-vector-spaces-msn1gxzx.md",
@@ -975,91 +975,91 @@
       "slug": "人工智能的优化方法-第8讲-梯度下降法-opt1l08",
       "title": "人工智能的优化方法：第 8 讲 梯度下降法",
       "publishedAt": "2026-11-15",
-      "hash": "17e0111eac297eb6ed940bbdf585de4175e79e2036378e4a32fa3623e0c57fb9"
+      "hash": "348bb78083ae2e43ca9e2fdc05d71ac3b453c74a118e525db4053d77795a389c"
     },
     {
       "sourcePath": "blog/电力系统分析/电力系统分析-第13讲-暂态分析概述与同步发电机模型-pwrtr01.md",
       "slug": "电力系统分析-第13讲-暂态分析概述与同步发电机模型-pwrtr01",
       "title": "电力系统分析：第13讲 暂态分析概述与同步发电机模型",
       "publishedAt": "2026-11-16",
-      "hash": "02545665cbd3437b80a86fac254514aed7b79d9b7314d159734e81c9e373b475"
+      "hash": "ce8cde594a0e0a2dcd27ceb65902ec63eec9c7b286847f264dde80851834c9ca"
     },
     {
       "sourcePath": "blog/电力系统分析/电力系统分析-第4章-第11讲-有功功率与频率调整-pwr4l11.md",
       "slug": "电力系统分析-第4章-第11讲-有功功率与频率调整-pwr4l11",
       "title": "电力系统分析：第4章 第11讲 有功功率与频率调整",
       "publishedAt": "2026-11-16",
-      "hash": "7309e52e7d314f4d553edda918bc17b51e4303d9d0a542b2727cee794e90a2ef"
+      "hash": "8924ca097fe47e14df4902de4340f07802feb49eabbc13673d312478cd77f86d"
     },
     {
       "sourcePath": "blog/电力系统分析/电力系统分析-第4章-第12讲-经济运行与经济调度-pwr4l12.md",
       "slug": "电力系统分析-第4章-第12讲-经济运行与经济调度-pwr4l12",
       "title": "电力系统分析：第4章 第12讲 经济运行与经济调度",
       "publishedAt": "2026-11-16",
-      "hash": "4332f9e5b2c468fd820e04a205fe1428b166730802746add573b627a013fb9e7"
+      "hash": "68d9af8d42e1e4dfba37dffbb5be02a1827e528b2a5037f9d8e430a7b655060c"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第6讲-DC-AC逆变器与PWM-pe1l06.md",
       "slug": "电力电子-第6讲-dc-ac逆变器与pwm-pe1l06",
       "title": "电力电子：第 6 讲 DC-AC 逆变器与 PWM",
       "publishedAt": "2026-11-18",
-      "hash": "58fcd5d71e6361d5dfe72c5c71e82c9bfcbcfb08df1dba5baa13b53a7d666f22"
+      "hash": "33cae7671d1eb329655356170951ae4da46ea64d83bf5c2bc7889e8d169ae853"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第7讲-缓冲电路与开关损耗-pe1l07.md",
       "slug": "电力电子-第7讲-缓冲电路与开关损耗-pe1l07",
       "title": "电力电子：第 7 讲 缓冲电路与开关损耗",
       "publishedAt": "2026-11-18",
-      "hash": "66159afc709a7650561b6f1850a0dac9d10e3af7509a3417a51fec6a7f1149e7"
+      "hash": "5241e564fefb274b61ed0a723ff5f0f6a212a5a6f96e4c66faf3ed0329a7bf5d"
     },
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第2讲-数学基础-bd02.md",
       "slug": "大数据技术与应用-第2讲-数学基础-bd02",
       "title": "大数据技术与应用：第 2 讲 数学基础",
       "publishedAt": "2026-11-18",
-      "hash": "d97e98699d70c07a9791aa19a9e0e178487b458d9eda8a5bd4f7d2cafee4cbce"
+      "hash": "aed673c5eeb9c407234d1a03c2656e697d451574bf027c57d9af40dbc7fca0df"
     },
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第3讲-分类与支持向量机及决策树-bd03.md",
       "slug": "大数据技术与应用-第3讲-分类与支持向量机及决策树-bd03",
       "title": "大数据技术与应用：第 3 讲 分类与支持向量机及决策树",
       "publishedAt": "2026-11-18",
-      "hash": "ae8276509f128f778144856741e9637461094639fb7edfe89a250e00aaba4a77"
+      "hash": "a8b87c987f6076b692a3c8f797fc6a4748cfa18304ba939ffa92484ce9e184c1"
     },
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第4讲-神经网络与反向传播-bd04.md",
       "slug": "大数据技术与应用-第4讲-神经网络与反向传播-bd04",
       "title": "大数据技术与应用：第 4 讲 神经网络与反向传播",
       "publishedAt": "2026-11-18",
-      "hash": "f8feb9be78ecddb01cd3bb17d5a63f587c4d4df14406f017e0589a8cb12a0a93"
+      "hash": "ade5b2e7f199f3dbb17efabf5f4b750272bc7b6e53320fe62f1f644217d2aba0"
     },
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第5讲-RNN与LSTM及图神经网络-bd05.md",
       "slug": "大数据技术与应用-第5讲-rnn与lstm及图神经网络-bd05",
       "title": "大数据技术与应用：第 5 讲 RNN与LSTM及图神经网络",
       "publishedAt": "2026-11-18",
-      "hash": "f7acc2d5815574d2ad325773e5de009b576fbb8c098bc22eaf26fb08098a659f"
+      "hash": "7541c0c21e14cbe10d44899cad4c0344c5021d05a6bf18a12b855d4e8834d436"
     },
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第6讲-Transformer与Attention-bd06.md",
       "slug": "大数据技术与应用-第6讲-transformer与attention-bd06",
       "title": "大数据技术与应用：第 6 讲 Transformer与Attention",
       "publishedAt": "2026-11-18",
-      "hash": "fea83f381795f75ce4ac59ccf907f60a1a3dfe9621fc2330a2ca5a299484a61b"
+      "hash": "f1bf04c00d430d67deecca44d8fd3f298a11206a061e742117d6e8e1d46cd872"
     },
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第7讲-集成学习与随机森林-bd07.md",
       "slug": "大数据技术与应用-第7讲-集成学习与随机森林-bd07",
       "title": "大数据技术与应用：第 7 讲 集成学习与随机森林",
       "publishedAt": "2026-11-18",
-      "hash": "394ba03c74dda537e3089154207b3efff0b8bd22ba6059f196b48dff82f05537"
+      "hash": "bc3a70ff7a2c3cc87f4375acf7152ccc90f83b683b690f83f633fbb4fb5edcff"
     },
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第8讲-聚类降维与生成模型-bd08.md",
       "slug": "大数据技术与应用-第8讲-聚类降维与生成模型-bd08",
       "title": "大数据技术与应用：第 8 讲 聚类降维与生成模型",
       "publishedAt": "2026-11-18",
-      "hash": "bbaf8548896824ce052310400954090116b13600deacf5a4c6bca119b2023bdd"
+      "hash": "28fb6ee583e160cedf60677e7019e2a7a64424cb4bdbda4ff051537ea1ddd7dd"
     },
     {
       "sourcePath": "blog/自动控制原理/自动控制原理-第6讲-零极点校正与频率响应及Nyquist入门-acs06.md",
@@ -1108,7 +1108,7 @@
       "slug": "电力系统分析-第15讲-同步发电机机端三相短路分析-pwrtr03",
       "title": "电力系统分析：第15讲 同步发电机机端三相短路分析",
       "publishedAt": "2026-11-30",
-      "hash": "be2c782ec3ad35a27290ec3ace330b804ca92e62026405d35835f54fc6d54ed5"
+      "hash": "0ef9b37220c849a086399aeacebd94faa7a41a6a8627e0d8d4800e90bb392585"
     },
     {
       "sourcePath": "blog/自动控制原理/自动控制原理-第10讲-能观性结构分解与状态反馈-acs10.md",

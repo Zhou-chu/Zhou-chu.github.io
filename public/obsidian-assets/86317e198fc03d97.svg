@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="-10 0 760 280" width="760" height="280" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect x="-10" y="0" width="760" height="280" fill="#ffffff"/>
+<text x="120" y="28" text-anchor="middle" font-size="14" font-weight="600" fill="#191919">① 次暂态（t = 0⁺）</text>
+<line x1="24" y1="70" x2="24" y2="124" stroke="#191919" stroke-width="1.5"/>
+<line x1="24" y1="156" x2="24" y2="210" stroke="#191919" stroke-width="1.5"/>
+<circle cx="24" cy="140" r="16" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="24" y="137" text-anchor="middle" font-size="12" fill="#191919">+</text><text x="24" y="152" text-anchor="middle" font-size="12" fill="#191919">−</text>
+<text x="46" y="145" font-size="13" fill="#191919" font-style="italic">E<tspan font-size="11" dy="4">q0</tspan><tspan dy="-4"></tspan></text>
+<line x1="24" y1="70" x2="50" y2="70" stroke="#191919" stroke-width="1.5"/>
+<rect x="50" y="62" width="40" height="16" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="70" y="56" text-anchor="middle" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">l</tspan><tspan dy="-4"></tspan></text>
+<line x1="90" y1="70" x2="120" y2="70" stroke="#191919" stroke-width="1.5"/>
+<line x1="24" y1="210" x2="120" y2="210" stroke="#191919" stroke-width="1.5"/>
+<line x1="120" y1="70" x2="120" y2="120" stroke="#191919" stroke-width="1.5"/>
+<line x1="120" y1="160" x2="120" y2="210" stroke="#191919" stroke-width="1.5"/>
+<rect x="112" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="132" y="145" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">ad</tspan><tspan dy="-4"></tspan></text>
+<line x1="120" y1="70" x2="168" y2="70" stroke="#191919" stroke-width="1.5"/>
+<line x1="120" y1="210" x2="168" y2="210" stroke="#191919" stroke-width="1.5"/>
+<line x1="168" y1="70" x2="168" y2="120" stroke="#191919" stroke-width="1.5"/>
+<line x1="168" y1="160" x2="168" y2="210" stroke="#191919" stroke-width="1.5"/>
+<rect x="160" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="180" y="145" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">fl</tspan><tspan dy="-4"></tspan></text>
+<line x1="168" y1="70" x2="216" y2="70" stroke="#191919" stroke-width="1.5"/>
+<line x1="168" y1="210" x2="216" y2="210" stroke="#191919" stroke-width="1.5"/>
+<line x1="216" y1="70" x2="216" y2="120" stroke="#191919" stroke-width="1.5"/>
+<line x1="216" y1="160" x2="216" y2="210" stroke="#191919" stroke-width="1.5"/>
+<rect x="208" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="228" y="145" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">Dl</tspan><tspan dy="-4"></tspan></text>
+<circle cx="120" cy="70" r="2.6" fill="#191919"/><circle cx="120" cy="210" r="2.6" fill="#191919"/>
+<text x="120" y="242" text-anchor="middle" font-size="13" fill="#191919">X″<tspan font-size="11" dy="4">d</tspan><tspan dy="-4"> = X</tspan><tspan font-size="11" dy="4">l</tspan><tspan dy="-4"> + X</tspan><tspan font-size="11" dy="4">ad</tspan><tspan dy="-4">∥X</tspan><tspan font-size="11" dy="4">fl</tspan><tspan dy="-4">∥X</tspan><tspan font-size="11" dy="4">Dl</tspan></text>
+<text x="120" y="264" text-anchor="middle" font-size="12" fill="#666666">f、D 绕组磁链都守恒</text>
+<text x="370" y="28" text-anchor="middle" font-size="14" font-weight="600" fill="#191919">② 暂态（D 电流已衰减完）</text>
+<line x1="274" y1="70" x2="274" y2="124" stroke="#191919" stroke-width="1.5"/>
+<line x1="274" y1="156" x2="274" y2="210" stroke="#191919" stroke-width="1.5"/>
+<circle cx="274" cy="140" r="16" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="274" y="137" text-anchor="middle" font-size="12" fill="#191919">+</text><text x="274" y="152" text-anchor="middle" font-size="12" fill="#191919">−</text>
+<text x="296" y="145" font-size="13" fill="#191919" font-style="italic">E<tspan font-size="11" dy="4">q0</tspan><tspan dy="-4"></tspan></text>
+<line x1="274" y1="70" x2="300" y2="70" stroke="#191919" stroke-width="1.5"/>
+<rect x="300" y="62" width="40" height="16" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="320" y="56" text-anchor="middle" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">l</tspan><tspan dy="-4"></tspan></text>
+<line x1="340" y1="70" x2="370" y2="70" stroke="#191919" stroke-width="1.5"/>
+<line x1="274" y1="210" x2="370" y2="210" stroke="#191919" stroke-width="1.5"/>
+<line x1="370" y1="70" x2="370" y2="120" stroke="#191919" stroke-width="1.5"/>
+<line x1="370" y1="160" x2="370" y2="210" stroke="#191919" stroke-width="1.5"/>
+<rect x="362" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="382" y="145" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">ad</tspan><tspan dy="-4"></tspan></text>
+<line x1="370" y1="70" x2="418" y2="70" stroke="#191919" stroke-width="1.5"/>
+<line x1="370" y1="210" x2="418" y2="210" stroke="#191919" stroke-width="1.5"/>
+<line x1="418" y1="70" x2="418" y2="120" stroke="#191919" stroke-width="1.5"/>
+<line x1="418" y1="160" x2="418" y2="210" stroke="#191919" stroke-width="1.5"/>
+<rect x="410" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="430" y="145" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">fl</tspan><tspan dy="-4"></tspan></text>
+<line x1="418" y1="70" x2="466" y2="70" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="418" y1="210" x2="466" y2="210" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="466" y1="70" x2="466" y2="120" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="466" y1="160" x2="466" y2="210" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="458" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="478" y="145" font-size="13" font-style="italic" fill="#9a9a9a">X<tspan font-size="11" dy="4">Dl</tspan><tspan dy="-4"></tspan></text>
+<line x1="455" y1="92" x2="477" y2="104" stroke="#9a9a9a" stroke-width="1.5"/>
+<circle cx="370" cy="70" r="2.6" fill="#191919"/><circle cx="370" cy="210" r="2.6" fill="#191919"/>
+<text x="370" y="242" text-anchor="middle" font-size="13" fill="#191919">X′<tspan font-size="11" dy="4">d</tspan><tspan dy="-4"> = X</tspan><tspan font-size="11" dy="4">l</tspan><tspan dy="-4"> + X</tspan><tspan font-size="11" dy="4">ad</tspan><tspan dy="-4">∥X</tspan><tspan font-size="11" dy="4">fl</tspan></text>
+<text x="370" y="264" text-anchor="middle" font-size="12" fill="#666666">只剩 f 绕组磁链守恒</text>
+<text x="620" y="28" text-anchor="middle" font-size="14" font-weight="600" fill="#191919">③ 稳态</text>
+<line x1="524" y1="70" x2="524" y2="124" stroke="#191919" stroke-width="1.5"/>
+<line x1="524" y1="156" x2="524" y2="210" stroke="#191919" stroke-width="1.5"/>
+<circle cx="524" cy="140" r="16" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="524" y="137" text-anchor="middle" font-size="12" fill="#191919">+</text><text x="524" y="152" text-anchor="middle" font-size="12" fill="#191919">−</text>
+<text x="546" y="145" font-size="13" fill="#191919" font-style="italic">E<tspan font-size="11" dy="4">q0</tspan><tspan dy="-4"></tspan></text>
+<line x1="524" y1="70" x2="550" y2="70" stroke="#191919" stroke-width="1.5"/>
+<rect x="550" y="62" width="40" height="16" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="570" y="56" text-anchor="middle" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">l</tspan><tspan dy="-4"></tspan></text>
+<line x1="590" y1="70" x2="620" y2="70" stroke="#191919" stroke-width="1.5"/>
+<line x1="524" y1="210" x2="620" y2="210" stroke="#191919" stroke-width="1.5"/>
+<line x1="620" y1="70" x2="620" y2="120" stroke="#191919" stroke-width="1.5"/>
+<line x1="620" y1="160" x2="620" y2="210" stroke="#191919" stroke-width="1.5"/>
+<rect x="612" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#191919" stroke-width="1.5"/>
+<text x="632" y="145" font-size="13" font-style="italic" fill="#191919">X<tspan font-size="11" dy="4">ad</tspan><tspan dy="-4"></tspan></text>
+<line x1="620" y1="70" x2="668" y2="70" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="620" y1="210" x2="668" y2="210" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="668" y1="70" x2="668" y2="120" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="668" y1="160" x2="668" y2="210" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="660" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="680" y="145" font-size="13" font-style="italic" fill="#9a9a9a">X<tspan font-size="11" dy="4">fl</tspan><tspan dy="-4"></tspan></text>
+<line x1="657" y1="92" x2="679" y2="104" stroke="#9a9a9a" stroke-width="1.5"/>
+<line x1="668" y1="70" x2="716" y2="70" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="668" y1="210" x2="716" y2="210" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="716" y1="70" x2="716" y2="120" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="716" y1="160" x2="716" y2="210" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="708" y="120" width="16" height="40" rx="3" fill="#fff" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="728" y="145" font-size="13" font-style="italic" fill="#9a9a9a">X<tspan font-size="11" dy="4">Dl</tspan><tspan dy="-4"></tspan></text>
+<line x1="705" y1="92" x2="727" y2="104" stroke="#9a9a9a" stroke-width="1.5"/>
+<circle cx="620" cy="70" r="2.6" fill="#191919"/><circle cx="620" cy="210" r="2.6" fill="#191919"/>
+<text x="620" y="242" text-anchor="middle" font-size="13" fill="#191919">X<tspan font-size="11" dy="4">d</tspan><tspan dy="-4"> = X</tspan><tspan font-size="11" dy="4">l</tspan><tspan dy="-4"> + X</tspan><tspan font-size="11" dy="4">ad</tspan></text>
+<text x="620" y="264" text-anchor="middle" font-size="12" fill="#666666">i<tspan font-size="10" dy="3">f</tspan><tspan dy="-3"> 回到 i</tspan><tspan font-size="10" dy="3">f0</tspan><tspan dy="-3">，转子不再反抗</tspan></text>
+</svg>

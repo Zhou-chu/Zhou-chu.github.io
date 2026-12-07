@@ -38,7 +38,7 @@ tags:
 
 ### 1-1 系统位置（P2）
 
-![DC-DC 变换器系统框图](/obsidian-assets/159fa2d152928562.png)
+![](/obsidian-assets/159fa2d152928562.png)
 
 斩波器（chopper）可以看作"变比连续可调的直流变压器"：像交流变压器一样，它能把直流电压降压或升压。典型系统为：
 
@@ -46,7 +46,7 @@ tags:
 
 ### 1-2 基本原理与占空比（P3）
 
-![斩波原理与输出波形](/obsidian-assets/10dda4a0f2fd201c.png)
+![](/obsidian-assets/10dda4a0f2fd201c.png)
 
 开关以周期 $T_s$ 重复通断：导通 $t_{on}$ 期间输出 $v_o = V_d$，关断 $t_{off}$ 期间 $v_o = 0$。输出电压平均值为
 
@@ -67,7 +67,7 @@ $$
 
 ## 二、换流与 PWM 基本单元（P4）
 
-![换流与 PWM 电路基本单元](/obsidian-assets/bcd24ea17d80b003.png)
+![](/obsidian-assets/bcd24ea17d80b003.png)
 
 左图中，晶体管关断后电感电流 $i_L$ 不能突变，必须换到二极管续流——这就是 DC-DC 电路中的**换流（commutation）**：电流在**可控开关**与**二极管**之间来回转移。
 
@@ -81,7 +81,7 @@ $$
 
 ## 三、PWM 调制原理（P5）
 
-![PWM 比较器与锯齿波调制](/obsidian-assets/ee05f88242f8dd8b.png)
+![](/obsidian-assets/ee05f88242f8dd8b.png)
 
 控制电压 $v_{control}$ 与一个重复的锯齿波 $v_{st}$（峰值 $\hat V_{st}$，频率 $f_s$）送入比较器：
 
@@ -112,7 +112,7 @@ $$
 
 ### 4-1 电路与两种模态（P7）
 
-![Buck 电路、两种模态与 voi 频谱](/obsidian-assets/ebb959c71b5aed94.png)
+![](/obsidian-assets/ebb959c71b5aed94.png)
 
 - **模态 1（开关导通）**：$V_d$ 经 $L$ 向 $C$ 与负载供电，二极管反偏，$v_L = V_d - V_o$；
 - **模态 2（开关关断）**：电感电流经二极管续流，$v_L = -V_o$。
@@ -121,7 +121,7 @@ $$
 
 ### 4-2 连续导通模式（CCM）的稳态分析（P8）
 
-![Buck 连续导通波形与公式](/obsidian-assets/040535c750c09e42.png)
+![](/obsidian-assets/040535c750c09e42.png)
 
 **两个基本假设**：
 
@@ -161,7 +161,7 @@ $\Delta I_L$ 在 $D = 0.5$ 时最大，为 $\dfrac{V_d}{4f_sL}$。
 
 ### 4-3 输出电压纹波（P9）
 
-![Buck 输出电压纹波](/obsidian-assets/56340bb0e921bb36.png)
+![](/obsidian-assets/56340bb0e921bb36.png)
 
 计算纹波时放弃假设 C2。电感电流 = 直流分量 $I_o$（流向负载）+ 三角波交流分量（全部流入电容）。电容电流为正的那一段（$i_L > I_o$）持续 $T_s/2$，三角形高为 $\Delta I_L/2$，充入的电荷为图中阴影面积：
 
@@ -185,7 +185,7 @@ $$
 
 ### 4-4 断续导通模式（DCM）（P10）
 
-![Buck 断续导通分析](/obsidian-assets/e13dc954bfa02ca3.png)
+![](/obsidian-assets/e13dc954bfa02ca3.png)
 
 **临界条件**：负载电流减小时，$i_L$ 的最低点下降；当最低点刚好为零时处于连续与断续的边界。此时平均电流等于三角波高度的一半：
 
@@ -236,14 +236,14 @@ $$
 
 ### 5-1 电路与两种模态（P12）
 
-![Boost 电路与两种模态](/obsidian-assets/6b8490995599b92e.png)
+![](/obsidian-assets/6b8490995599b92e.png)
 
 - **模态 1（开关导通）**：电感直接接在 $V_d$ 上储能，$v_L = V_d$；二极管反偏，负载由电容单独供电；
 - **模态 2（开关关断）**：电感电流经二极管流向电容与负载，$v_L = V_d - V_o$（为负）。
 
 ### 5-2 连续导通分析（P13）
 
-![Boost 连续导通波形与公式](/obsidian-assets/02e6ecdb834fda76.png)
+![](/obsidian-assets/02e6ecdb834fda76.png)
 
 假设 C1、C2 仍成立。
 
@@ -275,7 +275,7 @@ $$
 
 ### 5-3 输出电压纹波（P14）
 
-![Boost 输出电压纹波](/obsidian-assets/6b5530ca9fbcdb05.png)
+![](/obsidian-assets/6b5530ca9fbcdb05.png)
 
 二极管电流 $i_D$ 只在关断期间流通，其平均值等于 $I_o$。负载电流可认为恒为 $I_o$：
 
@@ -294,7 +294,7 @@ $$
 
 ### 5-4 断续导通（P15）
 
-![Boost 断续导通分析](/obsidian-assets/e83e8983b7558434.png)
+![](/obsidian-assets/e83e8983b7558434.png)
 
 **临界条件**：
 
@@ -353,7 +353,7 @@ $D$ 较小时第二个因子接近 1，与理想公式一致；$D$ 接近 1 时 
 
 ### 6-1 由 Buck 与 Boost 级联得到（P17）
 
-![Buck-Boost：Buck 与 Boost 的级联](/obsidian-assets/68767d9ebe760e0a.png)
+![](/obsidian-assets/68767d9ebe760e0a.png)
 
 把一个 Buck 和一个 Boost 串联，中间的直流电压为 $V_{o1} = DV_d$，最终输出 $V_o = \dfrac{V_{o1}}{1-D}$（两级用同一个占空比、同步开关）。
 
@@ -366,14 +366,14 @@ $D$ 较小时第二个因子接近 1，与理想公式一致；$D$ 接近 1 时 
 
 ### 6-2 电路与两种模态（P18）
 
-![Buck-Boost 电路与模态](/obsidian-assets/729c7975ad63b5b9.png)
+![](/obsidian-assets/729c7975ad63b5b9.png)
 
 - **模态 1（导通）**：电感接在 $V_d$ 上储能，$v_L = V_d$；二极管反偏，电容向负载供电；
 - **模态 2（关断）**：电感经二极管向电容和负载放电，$v_L = -V_o$（图中 $V_o$ 以下正上负为参考方向，故输出电压极性反转）。
 
 ### 6-3 连续导通分析（P19）
 
-![Buck-Boost 连续导通波形与公式](/obsidian-assets/60324915bfd976af.png)
+![](/obsidian-assets/60324915bfd976af.png)
 
 $$
 V_d = L\frac{\Delta I_L}{t_{on}},\qquad V_o = L\frac{\Delta I_L}{t_{off}}
@@ -403,7 +403,7 @@ $$
 
 ### 6-4 输出电压纹波（P20）
 
-![Buck-Boost 输出电压纹波](/obsidian-assets/219467cb3e4de0be.png)
+![](/obsidian-assets/219467cb3e4de0be.png)
 
 输出侧结构与 Boost 相同：导通期间二极管截止，电容独自给负载供电，放出电荷 $\Delta Q = I_oDT_s$：
 
@@ -413,7 +413,7 @@ $$
 
 ### 6-5 断续导通（P21）
 
-![Buck-Boost 断续导通分析](/obsidian-assets/54d0bb81c49cfed7.png)
+![](/obsidian-assets/54d0bb81c49cfed7.png)
 
 **临界条件**：
 
@@ -453,7 +453,7 @@ $$
 
 ### 7-1 由 Boost 与 Buck 级联得到（P23）
 
-![Cuk：Boost 与 Buck 的级联](/obsidian-assets/9279d713e289f6ba.png)
+![](/obsidian-assets/9279d713e289f6ba.png)
 
 与 Buck-Boost 相反，Cuk 电路是**先 Boost、后 Buck**：前级 Boost 的输出电容与后级 Buck 的开关合并。
 
@@ -464,7 +464,7 @@ $$
 
 ### 7-2 电路与模态（P24）
 
-![Cuk 电路与两种模态](/obsidian-assets/12a300227d4705f3.png)
+![](/obsidian-assets/12a300227d4705f3.png)
 
 能量通过电容 $C_1$ 从输入侧传到输出侧（Buck、Boost、Buck-Boost 都是靠电感传递能量）。
 
@@ -475,7 +475,7 @@ $$
 
 ### 7-3 连续导通分析（P25）
 
-![Cuk 连续导通公式与波形](/obsidian-assets/9e0a616ef30399db.png)
+![](/obsidian-assets/9e0a616ef30399db.png)
 
 设 $C_1$ 足够大，$v_{C1} \approx V_{c1}$；按图中参考方向，$v_{L2}$ 取"左负右正"。
 
@@ -582,7 +582,7 @@ $$
 
 下面的控件把 Buck、Boost、Buck-Boost 放在一起：拖动 $D$、$f_s$、$L$ 和负载电流，看电感电流波形、连续/断续的切换，以及工作点在电压比曲线上的位置。
 
-![widget|640](/obsidian-assets/fac76cfc592313eb.html)
+![widget](/obsidian-assets/6055dd528c8e35b3.html)
 
 ---
 
@@ -590,7 +590,7 @@ $$
 
 ### 8-1 状态方程（P28）
 
-![Cuk 仿真的两种模态与状态方程](/obsidian-assets/a1c85948aa984610.png)
+![](/obsidian-assets/a1c85948aa984610.png)
 
 以 $i_{L1}, i_{L2}, v_{c1}, v_{c2}$ 为状态变量，负载为纯电阻 $R$。为了让四个量在稳态下都是正数，这里统一取：$v_{c1}$ 为 $C_1$ 电压的大小（稳态约 25 V），$v_{c2}$ 为输出电压的大小（下正上负，稳态约 20 V），$i_{L2}$ 以实际负载电流方向为正。
 
@@ -622,15 +622,15 @@ $$
 
 ### 8-2 仿真参数与结果（P29–P31）
 
-![仿真参数与启动全过程](/obsidian-assets/abf65c309033d558.png)
+![](/obsidian-assets/abf65c309033d558.png)
 
 参数：$V_s = 5\,\text{V}$，$C_1 = C_2 = 100\,\mu\text{F}$，$L_1 = L_2 = 0.5\,\text{mH}$，$R_{load} = 5\,\Omega$，$f_s = 10\,\text{kHz}$，$D = 0.8$。
 
-![前五个周期](/obsidian-assets/1536467865f1c7c6.png)
+![](/obsidian-assets/1536467865f1c7c6.png)
 
 启动的前五个周期：$i_{L1}$ 近似线性上升，$v_{c1}$ 呈阶梯状上升（每个关断段被 $i_{L1}$ 充电），输出电压从零缓慢建立。
 
-![稳态下的五个周期](/obsidian-assets/69c2fb0fea2890d7.png)
+![](/obsidian-assets/69c2fb0fea2890d7.png)
 
 **用 7-3 的公式核对稳态结果**：
 
@@ -653,7 +653,7 @@ $$
 
 ### 9-1 电路与四象限运行（P32）
 
-![全桥变换器与四象限](/obsidian-assets/f9e2de5429c43485.png)
+![](/obsidian-assets/f9e2de5429c43485.png)
 
 两个桥臂 A、B，每臂上下两个开关并各自反并联二极管，负载接在 A、B 之间（典型为直流电机：$R_a$、$L_a$、反电势 $e_a$）。输出电压
 
@@ -665,7 +665,7 @@ $v_o$ 与 $i_o$ 都可正可负，所以全桥变换器可以**四象限运行**
 
 ### 9-2 双极性电压开关 PWM（P33）
 
-![双极性 PWM](/obsidian-assets/7da4b5cc9d80837b.png)
+![](/obsidian-assets/7da4b5cc9d80837b.png)
 
 $(T_{A+}, T_{B-})$ 与 $(T_{A-}, T_{B+})$ 两组成对动作，用 $v_{control}$ 与三角波 $v_{tri}$（峰值 $\hat V_{tri}$）比较：
 
@@ -700,7 +700,7 @@ $V_o$ 与 $v_{control}$ 成线性关系，且可在 $-V_d$ 到 $+V_d$ 之间连�
 
 ### 9-3 单极性电压开关 PWM（P34、P35）
 
-![单极性 PWM 的开关规律](/obsidian-assets/26f46ca01d701cd8.png)
+![](/obsidian-assets/26f46ca01d701cd8.png)
 
 两个桥臂分别控制：A 臂用 $v_{control}$ 与 $v_{tri}$ 比较，B 臂用 $-v_{control}$ 与同一个 $v_{tri}$ 比较。
 
@@ -715,7 +715,7 @@ $$
 
 平均输出与双极性相同。区别在于：$v_o$ 在 $V_o>0$ 时只在 $+V_d$ 与 $0$ 之间跳变（$V_o<0$ 时在 $0$ 与 $-V_d$ 之间），跳变幅值减半；且两臂错开动作，$v_o$ 的脉冲频率是 $2f_s$，相当于"等效地把开关频率加倍"，因此纹波更小。
 
-![单极性 PWM 的电流路径](/obsidian-assets/67bde1a802b30251.png)
+![](/obsidian-assets/67bde1a802b30251.png)
 
 输入电流 $i_d = i_{d1} + i_{d2}$，两臂分别贡献：
 
@@ -726,7 +726,7 @@ $$
 
 ### 9-4 两种 PWM 的输出纹波比较（P36）
 
-![全桥输出纹波：双极性与单极性](/obsidian-assets/8a00a34d4d485801.png)
+![](/obsidian-assets/8a00a34d4d485801.png)
 
 图中纵轴是输出纹波电压有效值 $V_{r,rms}$ 与 $V_d$ 之比，横轴是 $V_o/V_d$。两条曲线可以直接由波形算出（纹波有效值² = 总有效值² − 直流分量²）。
 

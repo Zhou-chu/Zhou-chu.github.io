@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Obsidian",
-  "noteCount": 160,
-  "assetCount": 561,
+  "noteCount": 161,
+  "assetCount": 565,
   "notes": [
     {
       "sourcePath": "blog/电机设计/电机设计-Ansys-RMxprt参数调整速查.md",
@@ -982,7 +982,7 @@
       "slug": "电力系统分析-第13讲-暂态分析概述与同步发电机模型-pwrtr01",
       "title": "电力系统分析：第13讲 暂态分析概述与同步发电机模型",
       "publishedAt": "2026-11-16",
-      "hash": "ce8cde594a0e0a2dcd27ceb65902ec63eec9c7b286847f264dde80851834c9ca"
+      "hash": "82f144f733d183e3db0a4e483391b172fcecb0144ac95e84aa721ae5ac3d2649"
     },
     {
       "sourcePath": "blog/电力系统分析/电力系统分析-第4章-第11讲-有功功率与频率调整-pwr4l11.md",
@@ -1101,14 +1101,14 @@
       "slug": "电力系统分析-第14讲-派克方程与同步发电机模型简化-pwrtr02",
       "title": "电力系统分析：第14讲 派克方程与同步发电机模型简化",
       "publishedAt": "2026-11-23",
-      "hash": "b65b58b7b682fe0917b371f18314ccf4e1a8bce006ce955c8598fd1552e4b5c4"
+      "hash": "13bb45322b544d10b4abee38d122d51bbb72db405071049ee141eed943ebc294"
     },
     {
       "sourcePath": "blog/电力系统分析/电力系统分析-第15讲-同步发电机机端三相短路分析-pwrtr03.md",
       "slug": "电力系统分析-第15讲-同步发电机机端三相短路分析-pwrtr03",
       "title": "电力系统分析：第15讲 同步发电机机端三相短路分析",
       "publishedAt": "2026-11-30",
-      "hash": "0ef9b37220c849a086399aeacebd94faa7a41a6a8627e0d8d4800e90bb392585"
+      "hash": "2ac6d244e9ad1d90eb8baf8775f0e2ed3d684528c02b6ebaa652f8422ebed898"
     },
     {
       "sourcePath": "blog/自动控制原理/自动控制原理-第10讲-能观性结构分解与状态反馈-acs10.md",
@@ -1123,6 +1123,13 @@
       "title": "自动控制原理：第 11 讲 状态反馈设计、积分控制与状态观测器",
       "publishedAt": "2026-12-03",
       "hash": "fb973eaf7dc15ab1ae0cd4c9377333f62f1004c195d0e366b0f5c1d425a304d8"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第16讲-对称分量法与单相接地短路-pwrtr04.md",
+      "slug": "电力系统分析-第16讲-对称分量法与单相接地短路-pwrtr04",
+      "title": "电力系统分析：第16讲 对称分量法与单相接地短路",
+      "publishedAt": "2026-12-07",
+      "hash": "88c4b81d848f6193c117f15286bc734776d2b5090240ed21d77000d39eb409d7"
     }
   ]
 }

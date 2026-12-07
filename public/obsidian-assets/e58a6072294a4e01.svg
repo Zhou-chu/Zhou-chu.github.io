@@ -1,0 +1,63 @@
+<!DOCTYPE svg  PUBLIC '-//W3C//DTD SVG 1.1//EN'  'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'>
+<svg width="604.8pt" height="259.2pt" version="1.1" viewBox="0 0 604.8 259.2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<path d="m0 259.2h604.8v-259.2h-604.8z" fill="#fff"/>
+<g stroke="#257de0" stroke-linecap="round" stroke-width="2">
+<path d="m146.5 137.2q42.59 0 82.94 0" fill="none"/>
+<path d="m224.6 134.8 4.8 2.4-4.8 2.4z" fill="#257de0"/>
+</g>
+<text transform="rotate(-0 189.1 130.3)" x="189.075128" y="130.282" fill="#257de0" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ua1</text>
+<g stroke="#f47230" stroke-linecap="round" stroke-width="2">
+<path d="m146.5 150.6q-13.33 0-24.42 0" fill="none"/>
+<path d="m126.9 153-4.8-2.4 4.8-2.4z" fill="#f47230"/>
+</g>
+<text transform="rotate(-0 105.4 154.7)" x="105.378043" y="154.7416" fill="#f47230" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ua2</text>
+<g stroke="#00a888" stroke-linecap="round" stroke-width="2">
+<path d="m146.5 170.6q-29.26 0-56.28 0" fill="none"/>
+<path d="m95.01 173-4.8-2.4 4.8-2.4z" fill="#00a888"/>
+</g>
+<text transform="rotate(-0 73.52 174.8)" x="73.519447" y="174.754" fill="#00a888" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ua0</text>
+<g fill="#666666" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="8.5px">
+<text transform="translate(66.44 217.7)">Ua1 = 0.766，Ua2 = -0.240，Ua0 = -0.526</text>
+<text transform="translate(66.44 226.2)">三者之和为 0，即 Uka = 0</text>
+</g>
+<text transform="rotate(-0 160.4 20.04)" x="160.386136" y="20.04" fill="#191919" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5px" text-anchor="middle">各序分量（a 相）</text>
+<defs>
+<path id="b" d="m0 2.5c0.663 0 1.299-0.2634 1.768-0.7322s0.7322-1.105 0.7322-1.768-0.2634-1.299-0.7322-1.768-1.105-0.7322-1.768-0.7322-1.299 0.2634-1.768 0.7322-0.7322 1.105-0.7322 1.768 0.2634 1.299 0.7322 1.768 1.105 0.7322 1.768 0.7322z" stroke="#257de0"/>
+</defs>
+<g clip-path="url(#a)">
+<use x="444.413864" y="137.22" fill="#257de0" stroke="#257de0" xlink:href="#b"/>
+</g>
+<g stroke="#257de0" stroke-dasharray="4.44,1.92" stroke-linecap="round" stroke-width="1.2">
+<path d="m444.4 137.2q42.76 0 84.18 0" fill="none" opacity=".45"/>
+<path d="m523.8 134.8 4.8 2.4-4.8 2.4z" fill="#257de0" opacity=".45"/>
+</g>
+<g stroke="#f47230" stroke-dasharray="4.44,1.92" stroke-linecap="round" stroke-width="1.2">
+<path d="m444.4 137.2q-21.38 37.03-42.09 72.9" fill="none" opacity=".45"/>
+<path d="m406.8 207.2-4.478 2.957 0.3215-5.357z" fill="#f47230" opacity=".45"/>
+</g>
+<g stroke="#00a888" stroke-dasharray="4.44,1.92" stroke-linecap="round" stroke-width="1.2">
+<path d="m444.4 137.2q-21.38-37.03-42.09-72.9" fill="none" opacity=".45"/>
+<path d="m402.6 69.67-0.3215-5.357 4.478 2.957z" fill="#00a888" opacity=".45"/>
+</g>
+<g stroke="#f47230" stroke-linecap="round" stroke-width="2">
+<path d="m444.4 137.2q-33.76 37.25-66.02 72.84" fill="none"/>
+<path d="m383.4 208.1-5.002 1.945 1.445-5.168z" fill="#f47230"/>
+</g>
+<text transform="rotate(-0 368.1 225.6)" x="368.118277" y="225.583064" fill="#f47230" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ukb</text>
+<g stroke="#00a888" stroke-linecap="round" stroke-width="2">
+<path d="m444.4 137.2q-33.76-37.25-66.02-72.84" fill="none"/>
+<path d="m379.8 69.55-1.445-5.168 5.002 1.945z" fill="#00a888"/>
+</g>
+<text transform="rotate(-0 368.1 57.22)" x="368.118277" y="57.216936" fill="#00a888" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ukc</text>
+<text transform="rotate(-0 451.3 128.7)" x="451.25571" y="128.667692" fill="#257de0" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10px">Uka = 0</text>
+<text transform="rotate(-0 337.5 239.8)" x="337.510017" y="239.847692" fill="#666666" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="8.5px">|Ukb| = |Ukc| = 1.176，两者夹角 95.6°</text>
+<text transform="rotate(-0 444.4 20.04)" x="444.413864" y="20.04" fill="#191919" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5px" text-anchor="middle">故障点三相电压（虚线为故障前 Ea、Eb、Ec）</text>
+<defs>
+<clipPath id="a">
+<rect x="333.2" y="26.04" width="222.4" height="222.4"/>
+</clipPath>
+</defs>
+</svg>

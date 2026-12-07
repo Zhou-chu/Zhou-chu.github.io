@@ -1,0 +1,115 @@
+<!DOCTYPE svg  PUBLIC '-//W3C//DTD SVG 1.1//EN'  'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'>
+<svg width="748.8pt" height="237.6pt" version="1.1" viewBox="0 0 748.8 237.6" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<path d="m0 237.6h748.8v-237.6h-748.8z" fill="#fff"/>
+<g stroke="#257de0" stroke-linecap="round" stroke-width="2">
+<path d="m84.59 118.8q24.6 0 46.96 0" fill="none"/>
+<path d="m126.7 116.4 4.8 2.4-4.8 2.4z" fill="#257de0"/>
+</g>
+<text transform="rotate(-0 148.5 123)" x="148.543205" y="122.98" fill="#257de0" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ia1</text>
+<g stroke="#257de0" stroke-linecap="round" stroke-width="2">
+<path d="m84.59 118.8q-12.3 21.3-23.48 40.67" fill="none"/>
+<path d="m65.59 156.5-4.478 2.957 0.3215-5.357z" fill="#257de0"/>
+</g>
+<text transform="rotate(-0 52.61 178.4)" x="52.614901" y="178.364232" fill="#257de0" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ib1</text>
+<g stroke="#257de0" stroke-linecap="round" stroke-width="2">
+<path d="m84.59 118.8q-12.3-21.3-23.48-40.67" fill="none"/>
+<path d="m61.43 83.49-0.3215-5.357 4.478 2.957z" fill="#257de0"/>
+</g>
+<text transform="rotate(-0 52.61 67.6)" x="52.614901" y="67.595768" fill="#257de0" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ic1</text>
+<text transform="rotate(-0 84.59 39.01)" x="84.591002" y="39.008998" fill="#191919" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5px" text-anchor="middle">正序：a→b→c 依次滞后 120°</text>
+<g stroke="#f47230" stroke-linecap="round" stroke-width="2">
+<path d="m243.6 118.8q24.6 0 46.96 0" fill="none"/>
+<path d="m285.7 116.4 4.8 2.4-4.8 2.4z" fill="#f47230"/>
+</g>
+<text transform="rotate(-0 307.5 123)" x="307.515517" y="122.98" fill="#f47230" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ia2</text>
+<g stroke="#f47230" stroke-linecap="round" stroke-width="2">
+<path d="m243.6 118.8q-12.3-21.3-23.48-40.67" fill="none"/>
+<path d="m220.4 83.49-0.3215-5.357 4.478 2.957z" fill="#f47230"/>
+</g>
+<text transform="rotate(-0 211.6 67.6)" x="211.587214" y="67.595768" fill="#f47230" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ib2</text>
+<g stroke="#f47230" stroke-linecap="round" stroke-width="2">
+<path d="m243.6 118.8q-12.3 21.3-23.48 40.67" fill="none"/>
+<path d="m224.6 156.5-4.478 2.957 0.3215-5.357z" fill="#f47230"/>
+</g>
+<text transform="rotate(-0 211.6 178.4)" x="211.587214" y="178.364232" fill="#f47230" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ic2</text>
+<text transform="rotate(-0 243.6 39.01)" x="243.563315" y="39.008998" fill="#191919" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5px" text-anchor="middle">负序：a→c→b 依次滞后 120°</text>
+<g stroke="#00a888" stroke-linecap="round" stroke-width="2">
+<path d="m402.5 108.5q24.6 0 46.96 0" fill="none"/>
+<path d="m444.7 106.1 4.8 2.4-4.8 2.4z" fill="#00a888"/>
+</g>
+<text transform="rotate(-0 466.5 112.6)" x="466.48783" y="112.64926" fill="#00a888" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ia0</text>
+<g stroke="#00a888" stroke-linecap="round" stroke-width="2">
+<path d="m402.5 118.8q24.6 0 46.96 0" fill="none"/>
+<path d="m444.7 116.4 4.8 2.4-4.8 2.4z" fill="#00a888"/>
+</g>
+<text transform="rotate(-0 466.5 123)" x="466.48783" y="122.98" fill="#00a888" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ib0</text>
+<g stroke="#00a888" stroke-linecap="round" stroke-width="2">
+<path d="m402.5 129.1q24.6 0 46.96 0" fill="none"/>
+<path d="m444.7 126.7 4.8 2.4-4.8 2.4z" fill="#00a888"/>
+</g>
+<text transform="rotate(-0 466.5 133.3)" x="466.48783" y="133.31074" fill="#00a888" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11px" font-style="italic" text-anchor="middle">Ic0</text>
+<text transform="rotate(-0 402.5 39.01)" x="402.535628" y="39.008998" fill="#191919" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5px" text-anchor="middle">零序：三相同相</text>
+<defs>
+<path id="b" d="m0 1.5c0.3978 0 0.7794-0.158 1.061-0.4393 0.2813-0.2813 0.4393-0.6629 0.4393-1.061s-0.158-0.7794-0.4393-1.061c-0.2813-0.2813-0.6629-0.4393-1.061-0.4393s-0.7794 0.158-1.061 0.4393c-0.2813 0.2813-0.4393 0.6629-0.4393 1.061s0.158 0.7794 0.4393 1.061c0.2813 0.2813 0.6629 0.4393 1.061 0.4393z" stroke="#191919"/>
+</defs>
+<g clip-path="url(#a)">
+<use x="508.470658" y="42.703029" fill="#191919" stroke="#191919" xlink:href="#b"/>
+</g>
+<g clip-path="url(#a)">
+<use x="508.470658" y="75.90898" fill="#191919" stroke="#191919" xlink:href="#b"/>
+</g>
+<g clip-path="url(#a)">
+<use x="508.470658" y="200.431296" fill="#191919" stroke="#191919" xlink:href="#b"/>
+</g>
+<g stroke="#00a888" stroke-linecap="round" stroke-width="1.8">
+<path d="m508.5 42.7q23.06 0 44.11 0" fill="none"/>
+<path d="m547.8 40.3 4.8 2.4-4.8 2.4z" fill="#00a888"/>
+</g>
+<g stroke="#257de0" stroke-linecap="round" stroke-width="1.8">
+<path d="m554.6 42.7q23.06 0 44.11 0" fill="none"/>
+<path d="m593.9 40.3 4.8 2.4-4.8 2.4z" fill="#257de0"/>
+</g>
+<g stroke="#f47230" stroke-linecap="round" stroke-width="1.8">
+<path d="m600.7 42.7q23.06 0 44.11 0" fill="none"/>
+<path d="m640 40.3 4.8 2.4-4.8 2.4z" fill="#f47230"/>
+</g>
+<text transform="rotate(-0 501.6 46.5)" x="501.552751" y="46.503029" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10px" font-style="italic" text-anchor="end">a</text>
+<text transform="rotate(-0 646.8 46.12)" x="646.828787" y="46.123029" fill="#444444" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="9px">Ia = 1</text>
+<g stroke="#00a888" stroke-linecap="round" stroke-width="1.8">
+<path d="m508.5 75.91q23.06 0 44.11 0" fill="none"/>
+<path d="m547.8 73.51 4.8 2.4-4.8 2.4z" fill="#00a888"/>
+</g>
+<g stroke="#257de0" stroke-linecap="round" stroke-width="1.8">
+<path d="m554.6 75.91q-11.53 19.97-22.05 38.2" fill="none"/>
+<path d="m537 111.1-4.478 2.957 0.3215-5.357z" fill="#257de0"/>
+</g>
+<g stroke="#f47230" stroke-linecap="round" stroke-width="1.8">
+<path d="m531.5 115.8q-11.53-19.97-22.05-38.2" fill="none"/>
+<path d="m509.8 83.01-0.3215-5.357 4.478 2.957z" fill="#f47230"/>
+</g>
+<text transform="rotate(-0 501.6 79.71)" x="501.552751" y="79.70898" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10px" font-style="italic" text-anchor="end">b</text>
+<text transform="rotate(-0 646.8 79.33)" x="646.828787" y="79.32898" fill="#444444" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="9px">Ib = 0（回到起点）</text>
+<g stroke="#00a888" stroke-linecap="round" stroke-width="1.8">
+<path d="m508.5 200.4q23.06 0 44.11 0" fill="none"/>
+<path d="m547.8 198 4.8 2.4-4.8 2.4z" fill="#00a888"/>
+</g>
+<g stroke="#257de0" stroke-linecap="round" stroke-width="1.8">
+<path d="m554.6 200.4q-11.53-19.97-22.05-38.2" fill="none"/>
+<path d="m532.9 167.6-0.3215-5.357 4.478 2.957z" fill="#257de0"/>
+</g>
+<g stroke="#f47230" stroke-linecap="round" stroke-width="1.8">
+<path d="m531.5 160.5q-11.53 19.97-22.05 38.2" fill="none"/>
+<path d="m514 195.7-4.478 2.957 0.3215-5.357z" fill="#f47230"/>
+</g>
+<text transform="rotate(-0 501.6 204.2)" x="501.552751" y="204.231296" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10px" font-style="italic" text-anchor="end">c</text>
+<text transform="rotate(-0 646.8 203.9)" x="646.828787" y="203.851296" fill="#444444" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="9px">Ic = 0（回到起点）</text>
+<text transform="rotate(-0 598.4 22.87)" x="598.403442" y="22.867216" fill="#191919" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5px" text-anchor="middle">逐相相加（例：Ia0=Ia1=Ia2=1/3）</text>
+<defs>
+<clipPath id="a">
+<rect x="487.7" y="28.87" width="221.4" height="179.9"/>
+</clipPath>
+</defs>
+</svg>

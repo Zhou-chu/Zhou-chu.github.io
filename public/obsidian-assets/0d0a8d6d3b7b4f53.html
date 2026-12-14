@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>复合序网与故障电流</title>
+<style>*{box-sizing:border-box}body{margin:0;color:#203b38;background:#f8f9f6;font:15px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:680px;margin:auto;padding:15px}nav,section{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}button{cursor:pointer;color:inherit;background:#e9ede9;border:0;padding:9px 0;border-radius:6px;font:inherit;font-size:clamp(12px,3.7vw,15px)}button[aria-pressed=true]{color:white;background:#205b52}svg{display:block;width:100%;max-width:490px;margin:auto}text{fill:#203b38;font:16px system-ui;text-anchor:middle}path,circle,rect{fill:none;stroke:#275752;stroke-width:2;stroke-linejoin:round}rect,circle{fill:white}label{display:flex;align-items:center;gap:9px;margin:8px 0}input{flex:1;min-width:45px;accent-color:#205b52}output{min-width:3em;text-align:right}section{border-block:1px solid #bccbc6;padding:10px 0;text-align:center}strong{display:block;font-size:21px}small{font-size:13px;color:#526965}p{margin:10px 0 0}#reset{padding:4px 9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;margin-top:12px}</style>
+<main><nav><button>单相接地</button><button>两相短路</button><button>两相接地</button></nav>
+<header><small>E = 1，X₁ = X₂ = 0.18 p.u.</small><button id="reset">复位</button></header>
+<svg viewBox="0 0 352 186" role="img" aria-label="故障点看到的序网络"></svg>
+<label>X₀<input aria-label="零序电抗" type="range" id="zero" min="0" max="150" value="22"><output id="x0"></output></label>
+<label>Xf<input aria-label="故障电抗" type="range" id="fault" min="0" max="100" value="0"><output id="xf"></output></label>
+<section><div><small>正序 |I₁|</small><strong></strong></div><div><small>故障相 |I|</small><strong></strong></div><div><small>入地 |3I₀|</small><strong></strong></div></section>
+<p id="msg"></p><small>电抗和电流均为标幺值。故障阻抗取 jXf，忽略电阻与故障前负荷电流。</small></main>
+<script>const $=s=>document.querySelector(s),buttons=[...document.querySelectorAll('nav button')];let mode=2;
+function box(x,y,s){return '<rect x="'+(x-35)+'" y="'+(y-16)+'" width="70" height="32" rx="3"/><text x="'+x+'" y="'+(y+5)+'">'+s+'</text>'}
+function render(){buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));let z=+$('#zero').value/100,f=+$('#fault').value/100,x=.18,h=z+3*f,q=x/(x+h);
+$('#x0').value=z.toFixed(2);$('#xf').value=f.toFixed(2);$('#zero').disabled=mode===1;
+let i=1/(x+[x+h,x+f,h*q][mode]),vals=[i,i*[3,Math.sqrt(3),Math.sqrt(3*(1-q*(1-q)))][mode],i*[3,0,3*q][mode]];
+document.querySelectorAll('strong').forEach((e,j)=>e.textContent=vals[j].toFixed(3));
+let diagram='<path d="M35 151V36H155"/><circle cx="35" cy="94" r="18"/><text x="35" y="99">E</text>'+box(99,36,'jX₁');
+if(mode===2)diagram+='<path d="M155 36H314V151H35M188 36V151"/>'+box(188,94,'jX₂')+box(314,70,'jX₀')+box(314,119,'3jXf')+'<circle cx="188" cy="36" r="3"/><circle cx="188" cy="151" r="3"/>';
+else diagram+='<path d="M155 36H311V151H35"/>'+box(219,36,'jX₂')+box(311,94,mode===0?'jX₀':'jXf')+(mode===0?box(175,151,'3jXf'):'<text x="167" y="105">零序开路</text>');
+$('svg').innerHTML=diagram;
+$('#msg').textContent=['a 相经电抗接地。三序串联，故障相电流就是入地电流。','b、c 相经电抗相连。没有接地点，改变零序电抗不会影响结果。','b、c 相短接后共同接地。增大零序支路电抗，入地电流减小，正序电流逐渐接近两相直接短路的 2.778。'][mode]}
+buttons.forEach((b,i)=>b.onclick=()=>{mode=i;render()});document.querySelectorAll('input').forEach(e=>e.oninput=render);$('#reset').onclick=()=>{mode=2;$('#zero').value=22;$('#fault').value=0;render()};render();new ResizeObserver(()=>parent.postMessage({type:'komorebi-widget-height',height:document.querySelector('main').offsetHeight},'*')).observe($('main'))</script></html>

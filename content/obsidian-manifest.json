@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Obsidian",
-  "noteCount": 161,
-  "assetCount": 565,
+  "noteCount": 162,
+  "assetCount": 568,
   "notes": [
     {
       "sourcePath": "blog/电机设计/电机设计-Ansys-RMxprt参数调整速查.md",
@@ -1130,6 +1130,13 @@
       "title": "电力系统分析：第16讲 对称分量法与单相接地短路",
       "publishedAt": "2026-12-07",
       "hash": "88c4b81d848f6193c117f15286bc734776d2b5090240ed21d77000d39eb409d7"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第18讲-静态稳定分析-pwrtr06.md",
+      "slug": "电力系统分析-第18讲-静态稳定分析-pwrtr06",
+      "title": "电力系统分析：第18讲 静态稳定分析",
+      "publishedAt": "2026-12-21",
+      "hash": "ce2e669dc9922236fefa38602d7b9d099ee35b2f0e8e19f065461a0672933bdc"
     }
   ]
 }

@@ -1,0 +1,433 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>异步电机 VVVF 调速与工频调压对比实验台</title>
+<style>
+:root { color-scheme: light dark; --bg:#ffffff; --ink:#141414; --muted:#666666; --mid:#7a7a7a; --light:#bdbdbd; --line:#d9d9d9; --fill:#f4f4f4; --accent:#1f4e79; --warn:#9c2b23; }
+@media (prefers-color-scheme: dark) { :root { --bg:#121212; --ink:#e8e8e8; --muted:#9a9a9a; --mid:#9a9a9a; --light:#555555; --line:#333333; --fill:#1b1b1b; --accent:#7db3e8; --warn:#e5857b; } }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px 18px; background: var(--bg); color: var(--ink); font: 13.5px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif; }
+h2 { margin: 0 0 4px; font-size: 15px; font-weight: 600; }
+p.sub { margin: 0 0 10px; color: var(--muted); font-size: 12.5px; }
+.bar { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; margin: 0 0 10px; }
+.btns { display: flex; flex-wrap: wrap; gap: 6px; }
+button { font: inherit; font-size: 12.5px; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 2px; padding: 2px 10px; cursor: pointer; }
+button:hover { border-color: var(--ink); }
+button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+button.ghost { color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); border-radius: 2px; padding: 10px 12px; min-width: 0; }
+label { display: flex; justify-content: space-between; gap: 8px; font-size: 12.5px; color: var(--muted); }
+label b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 14px; background: transparent; margin: 4px 0 8px; }
+input[type=range]::-webkit-slider-runnable-track { height: 2px; background: var(--line); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 12px; margin-top: -5px; border-radius: 50%; background: var(--ink); border: 0; }
+input[type=range]::-moz-range-track { height: 2px; background: var(--line); }
+input[type=range]::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: var(--ink); border: 0; }
+input[type=range]:focus { outline: none; }
+input[type=range]:focus-visible::-webkit-slider-thumb { outline: 1px solid var(--ink); outline-offset: 2px; }
+canvas { display: block; width: 100%; }
+.kv { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; color: var(--muted); margin: 2.5px 0; }
+.kv b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; text-align: right; }
+.kv b.warn { color: var(--warn); }
+.formula { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11.8px; color: var(--muted); margin: 7px 0 0; word-break: break-word; }
+.hint { margin-top: 8px; font-size: 12px; color: var(--muted); border-left: 2px solid var(--ink); padding-left: 8px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); margin-top: 8px; }
+.legend i { display: inline-block; width: 20px; height: 0; border-top: 2px solid var(--ink); margin-right: 5px; vertical-align: middle; }
+.legend i.a { border-top-color: var(--accent); }
+.legend i.m { border-top-color: var(--mid); border-top-width: 1.5px; }
+.legend i.d { border-top-style: dashed; }
+.legend i.l { border-top-color: var(--light); }
+.hidden { display: none !important; }
+sub, sup { line-height: 0; }
+</style></head><body>
+<h2>四极鼠笼异步电机：VVVF 三段调速包络与工频调压对比</h2>
+<p class="sub">基准参数对齐课件 Example 14-1（4 极、1 hp = 746 W、380 V / 50 Hz、额定转速 1425 r/min、额定转矩 5.00 N·m）。拖动频率观察基速以下恒转矩、基速以上弱磁恒功率及低频定子电阻压降对气隙磁通与失步转矩的影响；切换“工频调压”对比转差铜耗。</p>
+<div class="bar">
+  <div class="btns">
+    <button id="m0" class="on" type="button">VVVF 变频调速</button>
+    <button id="m1" type="button">工频调压调速 (50 Hz)</button>
+  </div>
+  <div class="btns">
+    <button id="l0" class="on" type="button">离心泵/风机 (T<sub>L</sub> ∝ n²)</button>
+    <button id="l1" type="button">恒转矩负载 (T<sub>L</sub> = const)</button>
+  </div>
+  <button id="rst" class="ghost" type="button">重置例 14-1 (30 Hz)</button>
+</div>
+<div class="grid">
+  <div class="card">
+    <div id="boxVVVF">
+      <label><span>定子频率 f</span><b id="vf"></b></label>
+      <input id="f" type="range" min="5" max="100" step="1" value="30">
+      <label><span>低频电压抬升 ΔV<sub>LL,0</sub></span><b id="vb"></b></label>
+      <input id="boost" type="range" min="0" max="42" step="1" value="0">
+    </div>
+    <div id="boxVV" class="hidden">
+      <label><span>定子线电压比例 V<sub>s</sub> / V<sub>rated</sub></span><b id="vv"></b></label>
+      <input id="vscale" type="range" min="0.30" max="1.00" step="0.01" value="0.70">
+      <label><span>转子电阻倍数 R<sub>r</sub> / R<sub>r0</sub></span><b id="vr"></b></label>
+      <input id="rscale" type="range" min="1.0" max="4.0" step="0.1" value="1.0">
+    </div>
+    <label><span>负载系数 k<sub>L</sub>（50 Hz 额定点处为 1.00）</span><b id="vk"></b></label>
+    <input id="kL" type="range" min="0.20" max="1.25" step="0.05" value="1.00">
+
+    <div class="kv"><span>定子线电压 V<sub>LL</sub> / 同步转速 n<sub>s</sub></span><b id="oVn"></b></div>
+    <div class="kv"><span>稳态工作点 n<sub>r</sub> / T<sub>em</sub></span><b id="oOp"></b></div>
+    <div class="kv"><span>转差率 s / 转差频率 f<sub>sl</sub></span><b id="oSl"></b></div>
+    <div class="kv"><span>定子相电流 I<sub>s</sub> / 气隙磁通比 φ<sub>ag</sub>/φ<sub>rated</sub></span><b id="oFl"></b></div>
+    <div class="kv"><span>当前失步峰值转矩 T<sub>max</sub></span><b id="oTm"></b></div>
+    <div class="kv"><span>转子铜耗比 P<sub>r</sub> / P<sub>em</sub> = s/(1−s)</span><b id="oPr"></b></div>
+    <div class="kv"><span>轴机械功率 P<sub>em</sub></span><b id="oPw"></b></div>
+    <p class="formula" id="fm"></p>
+    <div class="hint" id="hint"></div>
+  </div>
+  <div class="card">
+    <canvas id="cv" style="height:330px"></canvas>
+    <div class="legend">
+      <span><i class="a"></i>当前 T<sub>em</sub>(n<sub>r</sub>) 稳定段</span>
+      <span><i class="a d"></i>越过失步点段</span>
+      <span><i class="m"></i>负载 T<sub>L</sub>(n<sub>r</sub>)</span>
+      <span><i class="l"></i>50 Hz 额定曲线</span>
+      <span><i class="d"></i>VVVF 三段能力包络</span>
+    </div>
+  </div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const C = (n) => getComputedStyle(document.documentElement).getPropertyValue("--" + n).trim();
+const K = {};
+function refreshK() { ["bg","ink","muted","mid","light","line","fill","accent","warn"].forEach((n) => { K[n] = C(n); }); }
+
+// Calibrated 4-pole, 380V/50Hz, 1hp (746W at 1425 rpm -> T_rated = 5.00 N·m) per-phase Y parameters
+// Chosen so at 50Hz, V_LL=380V (V_ph=219.39V), s=0.05 (n_r=1425): T_em = 5.00 N·m, T_max ≈ 11.4 N·m (2.28 p.u.)
+const P_POLES = 4, F_RATED = 50, VLL_RATED = 380, VPH_RATED = 380 / Math.sqrt(3);
+const N_RATED = 1425, T_RATED = 5.00;
+const IMP_SCALE = 1.78458; // exact physical impedance scaling for 1 hp / 380 V Y-connected motor (T_em = 5.00 N·m at 1425 rpm without post-scaling)
+const Rs = 4.2 * IMP_SCALE, Rr0 = 4.18 * IMP_SCALE, Lls = 0.024 * IMP_SCALE, Llr = 0.024 * IMP_SCALE, Lm = 0.52 * IMP_SCALE;
+
+function evalPoint(f, Vll, nr, rMult) {
+  const Vph = Vll / Math.sqrt(3);
+  const we = 2 * Math.PI * f;
+  const ws = 4 * Math.PI * f / P_POLES;
+  const ns = 120 * f / P_POLES;
+  const s = (ns - nr) / ns;
+  const Rr = Rr0 * rMult;
+
+  // Thevenin of stator + Lm: Zs = Rs + j*we*Lls, Zm = j*we*Lm
+  const Xls = we * Lls, Xlr = we * Llr, Xm = we * Lm;
+  const denR = Rs, denX = Xls + Xm;
+  const den2 = denR * denR + denX * denX;
+  // Vth = Vph * (j Xm) / (Rs + j(Xls + Xm))
+  const vthRe = Vph * (Xm * denX) / den2;
+  const vthIm = Vph * (Xm * denR) / den2;
+  const Vth2 = vthRe * vthRe + vthIm * vthIm;
+  // Zth = (Rs + j Xls)*(j Xm) / (Rs + j(Xls + Xm))
+  const numRe = -Xls * Xm, numIm = Rs * Xm;
+  const Rth = (numRe * denR + numIm * denX) / den2;
+  const Xth = (numIm * denR - numRe * denX) / den2;
+
+  let Tem = 0, Ir = 0, Is = Vph / Math.hypot(Rs, Xls + Xm), Eag = Math.sqrt(Vth2);
+  if (Math.abs(s) > 1e-5) {
+    const Rrot = Rr / s;
+    const totR = Rth + Rrot, totX = Xth + Xlr;
+    const Ir2 = Vth2 / (totR * totR + totX * totX);
+    Ir = Math.sqrt(Ir2);
+    Tem = (3 / ws) * Ir2 * Rrot;
+    // Air-gap voltage magnitude |E_ag| = |Vph * Zpar / (Zs + Zpar)| and stator phase current |I_s| = Vph / |Zs + Zpar|
+    const pDen2 = Rrot * Rrot + (Xm + Xlr) * (Xm + Xlr);
+    const zpRe = (Xm * Xm * Rrot) / pDen2;
+    const zpIm = (Xm * (Rrot * Rrot + Xlr * (Xm + Xlr))) / pDen2;
+    const tRe = Rs + zpRe, tIm = Xls + zpIm;
+    const zTot = Math.hypot(tRe, tIm);
+    Is = Vph / zTot;
+    Eag = Vph * Math.hypot(zpRe, zpIm) / zTot;
+  }
+  return { Tem, Ir, Is, Eag, ns, ws, s, fsl: s * f };
+}
+
+const REF50 = evalPoint(50, 380, 1425, 1.0);
+const PHI_REF = REF50.Eag / 50;
+
+function motorAt(f, Vll, nr, rMult) {
+  const r = evalPoint(f, Vll, nr, rMult);
+  r.phiRatio = (r.Eag / f) / PHI_REF;
+  return r;
+}
+
+function loadTorque(nr, loadType, kL) {
+  if (loadType === 0) return kL * T_RATED * Math.pow(Math.max(0, nr) / N_RATED, 2);
+  return kL * T_RATED;
+}
+
+function vvvfVoltage(f, boost0) {
+  if (f >= F_RATED) return VLL_RATED;
+  const taper = 1 - f / F_RATED;
+  return Math.min(VLL_RATED, (VLL_RATED / F_RATED) * f + boost0 * taper);
+}
+
+let mode = 0, loadType = 0;
+
+function fit(c) {
+  refreshK();
+  const r = c.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 2);
+  c.width = Math.max(1, Math.round(r.width * d));
+  c.height = Math.max(1, Math.round(r.height * d));
+  const g = c.getContext("2d");
+  g.setTransform(d, 0, 0, d, 0, 0);
+  g.font = '11.5px system-ui, "Microsoft YaHei", sans-serif';
+  return { g, w: r.width, h: r.height };
+}
+
+function solveOperatingPoint(f, Vll, rMult, lType, kL) {
+  const ns = 120 * f / P_POLES;
+  // Find pull-out speed nr_pull in [0, ns]
+  let nPull = 0, tMax = -1e9;
+  const N = 300;
+  for (let i = 0; i <= N; i++) {
+    const nr = (ns * i) / N;
+    const t = motorAt(f, Vll, nr, rMult).Tem;
+    if (t > tMax) { tMax = t; nPull = nr; }
+  }
+  // Search stable intersection in [nPull, ns] where Tem(nr) - TL(nr) crosses from >=0 to <=0
+  let prevN = nPull;
+  let prevDiff = motorAt(f, Vll, prevN, rMult).Tem - loadTorque(prevN, lType, kL);
+  if (prevDiff < 0) return { found: false, nPull, tMax, reason: "overload" };
+  const M = 240;
+  for (let i = 1; i <= M; i++) {
+    const curN = nPull + ((ns - nPull) * i) / M;
+    const curDiff = motorAt(f, Vll, curN, rMult).Tem - loadTorque(curN, lType, kL);
+    if (prevDiff >= 0 && curDiff <= 0) {
+      // Bisection refine
+      let a = prevN, b = curN;
+      for (let k = 0; k < 24; k++) {
+        const mid = 0.5 * (a + b);
+        const dm = motorAt(f, Vll, mid, rMult).Tem - loadTorque(mid, lType, kL);
+        if (dm >= 0) a = mid; else b = mid;
+      }
+      const nStar = 0.5 * (a + b);
+      return { found: true, nr: nStar, nPull, tMax, pt: motorAt(f, Vll, nStar, rMult) };
+    }
+    prevN = curN; prevDiff = curDiff;
+  }
+  return { found: false, nPull, tMax, reason: "unstable" };
+}
+
+function draw() {
+  $("m0").className = mode === 0 ? "on" : "";
+  $("m1").className = mode === 1 ? "on" : "";
+  $("l0").className = loadType === 0 ? "on" : "";
+  $("l1").className = loadType === 1 ? "on" : "";
+  $("boxVVVF").className = mode === 0 ? "" : "hidden";
+  $("boxVV").className = mode === 1 ? "" : "hidden";
+
+  const kL = +$("kL").value;
+  $("vk").textContent = kL.toFixed(2) + " × 额定负载";
+
+  let f, Vll, rMult;
+  if (mode === 0) {
+    f = +$("f").value;
+    const boost0 = +$("boost").value;
+    Vll = vvvfVoltage(f, boost0);
+    rMult = 1.0;
+    $("vf").textContent = f + " Hz";
+    $("vb").textContent = boost0 + " V";
+  } else {
+    f = 50;
+    const vs = +$("vscale").value;
+    rMult = +$("rscale").value;
+    Vll = VLL_RATED * vs;
+    $("vv").textContent = Math.round(vs * 100) + "% (" + Vll.toFixed(0) + " V)";
+    $("vr").textContent = rMult.toFixed(1) + " × Rr0";
+  }
+
+  const ns = 120 * f / P_POLES;
+  const sol = solveOperatingPoint(f, Vll, rMult, loadType, kL);
+  $("oVn").textContent = Vll.toFixed(1) + " V / " + ns.toFixed(0) + " r/min";
+
+  if (sol.found) {
+    const p = sol.pt;
+    const Pem = p.Tem * (2 * Math.PI * sol.nr / 60);
+    const prRatio = p.s / Math.max(1e-4, 1 - p.s);
+    $("oOp").className = "";
+    $("oOp").textContent = sol.nr.toFixed(1) + " r/min / " + p.Tem.toFixed(2) + " N·m (" + (p.Tem / T_RATED).toFixed(2) + " p.u.)";
+    $("oSl").textContent = (p.s * 100).toFixed(2) + "% / " + p.fsl.toFixed(2) + " Hz";
+    $("oFl").textContent = p.Is.toFixed(2) + " A / " + p.phiRatio.toFixed(2);
+    $("oTm").textContent = sol.tMax.toFixed(2) + " N·m (" + (sol.tMax / T_RATED).toFixed(2) + " p.u.)";
+    $("oPr").className = prRatio > 0.20 ? "warn" : "";
+    $("oPr").textContent = (prRatio * 100).toFixed(1) + "% (转子铜耗 " + (Pem * prRatio).toFixed(0) + " W)";
+    $("oPw").textContent = Pem.toFixed(0) + " W (" + (Pem / 746).toFixed(2) + " hp)";
+
+    if (mode === 0) {
+      $("fm").textContent = f <= 50
+        ? "基速以下恒转矩区：V_s ≈ k₁₂f + R_sI_r，保持 φ_ag 近似恒定，T_em ≈ k₉f_sl"
+        : (f <= 85
+          ? "基速以上恒功率弱磁区：V_LL 钳在 380 V，φ_ag ∝ 1/f，最大可用转矩按 1/f 下降"
+          : "高速恒 f_sl 区：φ_ag 进一步减弱，接近失步边界，可用峰值转矩按 1/f² 下降");
+      if (f <= 15 && +$("boost").value < 8) {
+        $("hint").textContent = "低频未加足够电压抬升：定子电阻 R_s 压降吃掉了大部分端电压，φ_ag 跌至 " + p.phiRatio.toFixed(2) + "，失步转矩明显萎缩。试着调高 ΔV_LL,0 恢复磁通。";
+      } else if (f === 30 && +$("boost").value === 0 && loadType === 0 && Math.abs(kL - 1) < 0.01) {
+        $("hint").textContent = "对应课件例 14-1（228 V / 30 Hz 驱动离心负载）：课件用一阶近似 (30/50)² 估得 f_sl ≈ 0.90 Hz、n_r ≈ 873 r/min；含定子阻抗的精确等效电路给出 n_r = " + sol.nr.toFixed(1) + " r/min，轴功率仅约额定值的 " + ((Pem / 746) * 100).toFixed(0) + "%。";
+      } else if (f > 50) {
+        $("hint").textContent = "超过 50 Hz 后逆变器输出线电压已达上限 380 V，气隙磁通按 50/f 减弱（弱磁调速），失步转矩按 (50/f)² 迅速下降。";
+      } else {
+        $("hint").textContent = "小转差线性段稳定运行：转子铜耗仅占轴功率的 " + (prRatio * 100).toFixed(1) + "%，变频调速把同步转速直接降到负载附近，避免大转差发热。";
+      }
+    } else {
+      $("fm").textContent = "工频调压 (f = 50 Hz 固定)：T_em ∝ V_s²，靠增大转差率 s 降低转速，P_r / P_em = s/(1−s)";
+      $("hint").textContent = prRatio > 0.25
+        ? "注意转差损耗：转速降到同步转速的 " + ((1 - p.s) * 100).toFixed(0) + "% 时，转子铜耗高达机械输出功率的 " + (prRatio * 100).toFixed(1) + "%！工频调压因此只适合小功率风机或短时调速。"
+        : "工频降压使整条转矩曲线按 (V_s/V_rated)² 压缩；离心负载随转速平方下降，因此在右侧仍能找到稳定交点。";
+    }
+  } else {
+    $("oOp").className = "warn";
+    $("oOp").textContent = "无稳定工作点（失步堵转）";
+    $("oSl").textContent = "—";
+    const stallPt = motorAt(f, Vll, 0, rMult);
+    $("oFl").textContent = "堵转 " + stallPt.Is.toFixed(2) + " A / φ 比 " + stallPt.phiRatio.toFixed(2);
+    $("oTm").textContent = sol.tMax.toFixed(2) + " N·m";
+    $("oPr").className = "warn";
+    $("oPr").textContent = "堵转 s = 1（输入电磁功率全部变为转子损耗）";
+    $("oPw").textContent = "0 W";
+    $("fm").textContent = "稳定运行要求：T_max ≥ T_L 且交点满足 dT_L/dn_r > dT_em/dn_r";
+    $("hint").textContent = mode === 0
+      ? "当前失步转矩 (" + sol.tMax.toFixed(2) + " N·m) 小于负载需求：若是低频，请增加“低频电压抬升”补偿 R_s 压降；若是高频弱磁区，说明已超出 1/f² 高速转矩能力包络。"
+      : "工频降压后峰值转矩按 V_s² 跌落，低于恒转矩负载（或落在左侧不稳定段）。可增大转子电阻倍数观察高阻转子如何把失步点左移以换取恒转矩调速范围。";
+  }
+
+  // Plot torque-speed plane
+  const { g, w, h } = fit($("cv"));
+  g.clearRect(0, 0, w, h);
+  const pl = 42, pr = 14, pt = 16, pb = 28;
+  const pw = w - pl - pr, ph = h - pt - pb;
+  const nMax = mode === 0 ? 3000 : 1650;
+  const tMin = -2.0, tMaxPlot = 13.0;
+  const xOf = (n) => pl + (n / nMax) * pw;
+  const yOf = (t) => pt + ((tMaxPlot - t) / (tMaxPlot - tMin)) * ph;
+
+  // Grid & zero line
+  g.strokeStyle = K.line; g.lineWidth = 1;
+  [0, 5, 10].forEach((tv) => {
+    g.beginPath(); g.moveTo(pl, yOf(tv)); g.lineTo(w - pr, yOf(tv)); g.stroke();
+  });
+  g.strokeStyle = K.mid;
+  g.beginPath(); g.moveTo(pl, yOf(0)); g.lineTo(w - pr, yOf(0)); g.stroke();
+  g.beginPath(); g.moveTo(pl, pt); g.lineTo(pl, h - pb); g.stroke();
+
+  // Region boundaries in VVVF mode (1425 rpm rated, ~2550 rpm constant-fsl boundary)
+  if (mode === 0) {
+    const nB1 = 1425, nB2 = 2475; // ~85 Hz boundary where 1/f transitions to 1/f^2
+    g.save();
+    g.strokeStyle = K.line; g.setLineDash([3, 3]);
+    [nB1, nB2].forEach((nb) => {
+      if (nb < nMax) { g.beginPath(); g.moveTo(xOf(nb), pt); g.lineTo(xOf(nb), yOf(0)); g.stroke(); }
+    });
+    // Three-region capability envelope
+    g.strokeStyle = K.ink; g.lineWidth = 1.3; g.setLineDash([5, 4]);
+    g.beginPath();
+    for (let n = 0; n <= nMax; n += 15) {
+      let tCap;
+      if (n <= nB1) tCap = T_RATED;
+      else if (n <= nB2) tCap = T_RATED * (nB1 / n);
+      else tCap = T_RATED * (nB1 / nB2) * Math.pow(nB2 / n, 2);
+      const x = xOf(n), y = yOf(tCap);
+      if (n === 0) g.moveTo(x, y); else g.lineTo(x, y);
+    }
+    g.stroke();
+    g.restore();
+    g.fillStyle = K.muted;
+    if (pw > 300) {
+      g.fillText("恒转矩区", xOf(420), pt + 12);
+      g.fillText("恒功率区(1/f)", xOf(1620), pt + 12);
+      g.fillText("恒f_sl区(1/f²)", xOf(2510), pt + 12);
+    }
+  }
+
+  // Reference 50 Hz rated curve
+  g.save();
+  g.strokeStyle = K.light; g.lineWidth = 1.3; g.setLineDash([]);
+  g.beginPath();
+  for (let i = 0; i <= 180; i++) {
+    const n = (1580 * i) / 180;
+    if (n > nMax) break;
+    const t = motorAt(50, 380, n, 1.0).Tem;
+    if (i === 0) g.moveTo(xOf(n), yOf(t)); else g.lineTo(xOf(n), yOf(t));
+  }
+  g.stroke();
+  g.restore();
+
+  // Load curve TL(nr)
+  g.save();
+  g.strokeStyle = K.mid; g.lineWidth = 1.6;
+  g.beginPath();
+  for (let i = 0; i <= 200; i++) {
+    const n = (nMax * i) / 200;
+    const tl = loadTorque(n, loadType, kL);
+    if (tl > tMaxPlot * 1.05) break;
+    if (i === 0) g.moveTo(xOf(n), yOf(tl)); else g.lineTo(xOf(n), yOf(tl));
+  }
+  g.stroke();
+  g.restore();
+
+  // Current motor curve: dashed from 0 to nPull, solid from nPull to 1.08*ns (showing braking below 0!)
+  const nEnd = Math.min(nMax, ns * 1.08);
+  g.save();
+  g.strokeStyle = K.accent; g.lineWidth = 2.0;
+  // Unstable dashed left of pull-out
+  g.setLineDash([5, 4]);
+  g.beginPath();
+  const M1 = 120;
+  for (let i = 0; i <= M1; i++) {
+    const n = (sol.nPull * i) / M1;
+    const t = motorAt(f, Vll, n, rMult).Tem;
+    if (i === 0) g.moveTo(xOf(n), yOf(t)); else g.lineTo(xOf(n), yOf(t));
+  }
+  g.stroke();
+  // Stable solid right of pull-out (including generating negative Tem for n > ns)
+  g.setLineDash([]);
+  g.beginPath();
+  const M2 = 120;
+  for (let i = 0; i <= M2; i++) {
+    const n = sol.nPull + ((nEnd - sol.nPull) * i) / M2;
+    const t = motorAt(f, Vll, n, rMult).Tem;
+    if (t < tMin) break;
+    if (i === 0) g.moveTo(xOf(n), yOf(t)); else g.lineTo(xOf(n), yOf(t));
+  }
+  g.stroke();
+  g.restore();
+
+  // Operating point dot
+  if (sol.found && sol.nr <= nMax) {
+    const ox = xOf(sol.nr), oy = yOf(sol.pt.Tem);
+    g.fillStyle = K.accent;
+    g.beginPath(); g.arc(ox, oy, 4.5, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = K.bg; g.lineWidth = 1.5; g.stroke();
+  }
+
+  // Axis ticks & labels
+  g.fillStyle = K.muted; g.textAlign = "right";
+  [0, 5, 10].forEach((tv) => { g.fillText(tv + "", pl - 5, yOf(tv) + 4); });
+  g.textAlign = "left";
+  g.fillText("T (N·m)", 4, pt + 10);
+  g.textAlign = "center";
+  const stepN = mode === 0 ? 500 : 300;
+  for (let n = 0; n <= nMax; n += stepN) {
+    g.fillText(n + "", xOf(n), h - 8);
+  }
+  g.textAlign = "right";
+  g.fillText("n_r (r/min)", w - pr, h - 8);
+}
+
+$("m0").onclick = () => { mode = 0; draw(); };
+$("m1").onclick = () => { mode = 1; draw(); };
+$("l0").onclick = () => { loadType = 0; draw(); };
+$("l1").onclick = () => { loadType = 1; draw(); };
+$("rst").onclick = () => {
+  mode = 0; loadType = 0;
+  $("f").value = 30; $("boost").value = 0; $("kL").value = 1.00;
+  $("vscale").value = 0.70; $("rscale").value = 1.0;
+  draw();
+};
+["f","boost","vscale","rscale","kL"].forEach((id) => { $(id).addEventListener("input", draw); });
+addEventListener("resize", draw);
+try { matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw); } catch (e) {}
+draw();
+</script>
+<script data-komorebi-widget>(function(){function r(){var b=document.body,d=document.documentElement;var h=Math.ceil(Math.max(b?b.scrollHeight:0,b?b.getBoundingClientRect().height:0,d.getBoundingClientRect().height));parent.postMessage({type:"komorebi-widget-height",height:h},"*")}addEventListener("load",r);addEventListener("resize",r);if(window.ResizeObserver){var o=new ResizeObserver(r);o.observe(document.documentElement);if(document.body)o.observe(document.body)}setTimeout(r,300);setTimeout(r,1500)})();</script>
+</body></html>

@@ -1,9 +1,65 @@
 {
   "version": 1,
   "source": "Obsidian",
-  "noteCount": 162,
-  "assetCount": 568,
+  "noteCount": 163,
+  "assetCount": 1241,
   "notes": [
+    {
+      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第2讲-数学基础-bd02.md",
+      "slug": "大数据技术与应用-第2讲-数学基础-bd02",
+      "title": "大数据技术与应用：第 2 讲 数学基础",
+      "publishedAt": "2026-11-18",
+      "hash": "aed673c5eeb9c407234d1a03c2656e697d451574bf027c57d9af40dbc7fca0df"
+    },
+    {
+      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第3讲-分类与支持向量机及决策树-bd03.md",
+      "slug": "大数据技术与应用-第3讲-分类与支持向量机及决策树-bd03",
+      "title": "大数据技术与应用：第 3 讲 分类与支持向量机及决策树",
+      "publishedAt": "2026-11-18",
+      "hash": "a8b87c987f6076b692a3c8f797fc6a4748cfa18304ba939ffa92484ce9e184c1"
+    },
+    {
+      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第4讲-神经网络与反向传播-bd04.md",
+      "slug": "大数据技术与应用-第4讲-神经网络与反向传播-bd04",
+      "title": "大数据技术与应用：第 4 讲 神经网络与反向传播",
+      "publishedAt": "2026-11-18",
+      "hash": "ade5b2e7f199f3dbb17efabf5f4b750272bc7b6e53320fe62f1f644217d2aba0"
+    },
+    {
+      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第5讲-RNN与LSTM及图神经网络-bd05.md",
+      "slug": "大数据技术与应用-第5讲-rnn与lstm及图神经网络-bd05",
+      "title": "大数据技术与应用：第 5 讲 RNN与LSTM及图神经网络",
+      "publishedAt": "2026-11-18",
+      "hash": "7541c0c21e14cbe10d44899cad4c0344c5021d05a6bf18a12b855d4e8834d436"
+    },
+    {
+      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第6讲-Transformer与Attention-bd06.md",
+      "slug": "大数据技术与应用-第6讲-transformer与attention-bd06",
+      "title": "大数据技术与应用：第 6 讲 Transformer与Attention",
+      "publishedAt": "2026-11-18",
+      "hash": "f1bf04c00d430d67deecca44d8fd3f298a11206a061e742117d6e8e1d46cd872"
+    },
+    {
+      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第7讲-集成学习与随机森林-bd07.md",
+      "slug": "大数据技术与应用-第7讲-集成学习与随机森林-bd07",
+      "title": "大数据技术与应用：第 7 讲 集成学习与随机森林",
+      "publishedAt": "2026-11-18",
+      "hash": "bc3a70ff7a2c3cc87f4375acf7152ccc90f83b683b690f83f633fbb4fb5edcff"
+    },
+    {
+      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第8讲-聚类降维与生成模型-bd08.md",
+      "slug": "大数据技术与应用-第8讲-聚类降维与生成模型-bd08",
+      "title": "大数据技术与应用：第 8 讲 聚类降维与生成模型",
+      "publishedAt": "2026-11-18",
+      "hash": "28fb6ee583e160cedf60677e7019e2a7a64424cb4bdbda4ff051537ea1ddd7dd"
+    },
+    {
+      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第9讲-强化学习与Q学习-bd09.md",
+      "slug": "大数据技术与应用-第9讲-强化学习与q学习-bd09",
+      "title": "大数据技术与应用：第 9 讲 强化学习与 Q 学习",
+      "publishedAt": "2026-11-18",
+      "hash": "6ee989dbbf24ee7a9add06fec5a0c21c29c5d074e73a81c2c549905987c1396f"
+    },
     {
       "sourcePath": "blog/电机设计/电机设计-Ansys-RMxprt参数调整速查.md",
       "slug": "电机设计-ansys-rmxprt-参数调整-mdj03",
@@ -24,6 +80,13 @@
       "title": "什么是织构：硅钢片中的晶粒取向分布",
       "publishedAt": "2026-09-17",
       "hash": "513e038d4ac00e48b81db1425efbb2c64fa5bcbe87e950a2db2d5d37348cfe3b"
+    },
+    {
+      "sourcePath": "blog/电力电子/电力电子-第12讲-异步电机变频调速与矢量控制-pe1l12.md",
+      "slug": "电力电子-第12讲-异步电机变频调速与矢量控制-pe1l12",
+      "title": "电力电子：第 12 讲 异步电机变频调速与矢量控制",
+      "publishedAt": "2026-12-22",
+      "hash": "932afe4602f9147e1808b8037d4f41c851f95851cdf6978a441fc5558bbca7f3"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第1讲-Introduction-导论-pe1l01.md",
@@ -61,6 +124,20 @@
       "hash": "33f75d88015fb5d72b0f5e01776d6ca278050309a09463574effea93034eded9"
     },
     {
+      "sourcePath": "blog/电力电子/电力电子-第6讲-DC-AC逆变器与PWM-pe1l06.md",
+      "slug": "电力电子-第6讲-dc-ac逆变器与pwm-pe1l06",
+      "title": "电力电子：第 6 讲 DC-AC 逆变器与 PWM",
+      "publishedAt": "2026-11-18",
+      "hash": "33cae7671d1eb329655356170951ae4da46ea64d83bf5c2bc7889e8d169ae853"
+    },
+    {
+      "sourcePath": "blog/电力电子/电力电子-第7讲-缓冲电路与开关损耗-pe1l07.md",
+      "slug": "电力电子-第7讲-缓冲电路与开关损耗-pe1l07",
+      "title": "电力电子：第 7 讲 缓冲电路与开关损耗",
+      "publishedAt": "2026-11-18",
+      "hash": "5241e564fefb274b61ed0a723ff5f0f6a212a5a6f96e4c66faf3ed0329a7bf5d"
+    },
+    {
       "sourcePath": "blog/电力电子/电力电子-宽禁带功率半导体器件综述-SiC与GaN-wbg01.md",
       "slug": "宽禁带功率半导体器件综述-sic与gan-wbg01",
       "title": "宽禁带功率半导体器件综述 Digest：SiC 与 GaN",
@@ -73,6 +150,41 @@
       "title": "电力系统分析：标幺制入门（交互演示）",
       "publishedAt": "2026-10-18",
       "hash": "b7bc86291f872848ddf0faeba77241625944ffe74a2f577805c389f56d454153"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第13讲-暂态分析概述与同步发电机模型-pwrtr01.md",
+      "slug": "电力系统分析-第13讲-暂态分析概述与同步发电机模型-pwrtr01",
+      "title": "电力系统分析：第13讲 暂态分析概述与同步发电机模型",
+      "publishedAt": "2026-11-16",
+      "hash": "82f144f733d183e3db0a4e483391b172fcecb0144ac95e84aa721ae5ac3d2649"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第14讲-派克方程与同步发电机模型简化-pwrtr02.md",
+      "slug": "电力系统分析-第14讲-派克方程与同步发电机模型简化-pwrtr02",
+      "title": "电力系统分析：第14讲 派克方程与同步发电机模型简化",
+      "publishedAt": "2026-11-23",
+      "hash": "13bb45322b544d10b4abee38d122d51bbb72db405071049ee141eed943ebc294"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第15讲-同步发电机机端三相短路分析-pwrtr03.md",
+      "slug": "电力系统分析-第15讲-同步发电机机端三相短路分析-pwrtr03",
+      "title": "电力系统分析：第15讲 同步发电机机端三相短路分析",
+      "publishedAt": "2026-11-30",
+      "hash": "2ac6d244e9ad1d90eb8baf8775f0e2ed3d684528c02b6ebaa652f8422ebed898"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第16讲-对称分量法与单相接地短路-pwrtr04.md",
+      "slug": "电力系统分析-第16讲-对称分量法与单相接地短路-pwrtr04",
+      "title": "电力系统分析：第16讲 对称分量法与单相接地短路",
+      "publishedAt": "2026-12-07",
+      "hash": "88c4b81d848f6193c117f15286bc734776d2b5090240ed21d77000d39eb409d7"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第18讲-静态稳定分析-pwrtr06.md",
+      "slug": "电力系统分析-第18讲-静态稳定分析-pwrtr06",
+      "title": "电力系统分析：第18讲 静态稳定分析",
+      "publishedAt": "2026-12-21",
+      "hash": "ce2e669dc9922236fefa38602d7b9d099ee35b2f0e8e19f065461a0672933bdc"
     },
     {
       "sourcePath": "blog/电力系统分析/电力系统分析-第1章-第1讲-电力系统概述-pwr1l01.md",
@@ -143,6 +255,20 @@
       "title": "电力系统分析：第4章 第10讲 无功功率与电压调整",
       "publishedAt": "2026-11-02",
       "hash": "592f9a060e91f69dd5c35895f9d60900705bb4f997ae7d8334d642222494fc85"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第4章-第11讲-有功功率与频率调整-pwr4l11.md",
+      "slug": "电力系统分析-第4章-第11讲-有功功率与频率调整-pwr4l11",
+      "title": "电力系统分析：第4章 第11讲 有功功率与频率调整",
+      "publishedAt": "2026-11-16",
+      "hash": "8924ca097fe47e14df4902de4340f07802feb49eabbc13673d312478cd77f86d"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第4章-第12讲-经济运行与经济调度-pwr4l12.md",
+      "slug": "电力系统分析-第4章-第12讲-经济运行与经济调度-pwr4l12",
+      "title": "电力系统分析：第4章 第12讲 经济运行与经济调度",
+      "publishedAt": "2026-11-16",
+      "hash": "68d9af8d42e1e4dfba37dffbb5be02a1827e528b2a5037f9d8e430a7b655060c"
     },
     {
       "sourcePath": "blog/调试日志/Deepseek Harness抢救日志-0830.md",
@@ -362,6 +488,13 @@
       "hash": "cdba61bd613f790a56580ce9ec5f824e3980619b9e2a5568dd14c18b7529d1b0"
     },
     {
+      "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第8讲-梯度下降法-opt1l08.md",
+      "slug": "人工智能的优化方法-第8讲-梯度下降法-opt1l08",
+      "title": "人工智能的优化方法：第 8 讲 梯度下降法",
+      "publishedAt": "2026-11-15",
+      "hash": "348bb78083ae2e43ca9e2fdc05d71ac3b453c74a118e525db4053d77795a389c"
+    },
+    {
       "sourcePath": "blog/人工智能的优化方法/chapter-1-vector-spaces-msn1gxzx.md",
       "slug": "chapter-1-vector-spaces-msn1gxzx",
       "title": "Chapter 1-Vector Spaces",
@@ -509,6 +642,20 @@
       "hash": "fedbd66ba7958e80ca72d9e9832dfb1c6389b5a7b4b77753fe17ae2b00e8d0fc"
     },
     {
+      "sourcePath": "blog/自动控制原理/自动控制原理-第10讲-能观性结构分解与状态反馈-acs10.md",
+      "slug": "自动控制原理-第10讲-能观性结构分解与状态反馈-acs10",
+      "title": "自动控制原理：第 10 讲 能观性、结构分解与状态反馈",
+      "publishedAt": "2026-11-26",
+      "hash": "0b1e970789e4141c0e881f7b63a0e8af576c4795608c771b46385d32101ac072"
+    },
+    {
+      "sourcePath": "blog/自动控制原理/自动控制原理-第11讲-状态反馈设计积分控制与状态观测器-acs11.md",
+      "slug": "自动控制原理-第11讲-状态反馈设计积分控制与状态观测器-acs11",
+      "title": "自动控制原理：第 11 讲 状态反馈设计、积分控制与状态观测器",
+      "publishedAt": "2026-12-03",
+      "hash": "fb973eaf7dc15ab1ae0cd4c9377333f62f1004c195d0e366b0f5c1d425a304d8"
+    },
+    {
       "sourcePath": "blog/自动控制原理/自动控制原理-第1讲-绪论与系统的数学模型-acs01.md",
       "slug": "自动控制原理-第1讲-绪论与系统的数学模型-acs01",
       "title": "自动控制原理：第 1 讲 绪论与系统的数学模型",
@@ -542,6 +689,34 @@
       "title": "自动控制原理：第 5 讲 根轨迹法与高阶系统时域近似",
       "publishedAt": "2026-10-22",
       "hash": "66e7095fcbc983d5ce6cc92a10168d81dbb1140394f4d0bc1b84174daaace090"
+    },
+    {
+      "sourcePath": "blog/自动控制原理/自动控制原理-第6讲-零极点校正与频率响应及Nyquist入门-acs06.md",
+      "slug": "自动控制原理-第6讲-零极点校正与频率响应及nyquist入门-acs06",
+      "title": "自动控制原理：第 6 讲 零极点校正与频率响应及 Nyquist 入门",
+      "publishedAt": "2026-11-18",
+      "hash": "962715fd9146fb5b90a82dd556cf53654256c294579be103f94c03328e8d8884"
+    },
+    {
+      "sourcePath": "blog/自动控制原理/自动控制原理-第7讲-Nyquist判据Bode图与稳定裕度-acs07.md",
+      "slug": "自动控制原理-第7讲-nyquist判据bode图与稳定裕度-acs07",
+      "title": "自动控制原理：第 7 讲 Nyquist 判据、Bode 图与稳定裕度",
+      "publishedAt": "2026-11-18",
+      "hash": "5dccba5b5043ac2e3a9ca1147b883c598bb1606540fa74ef7d2aa163668d7e5c"
+    },
+    {
+      "sourcePath": "blog/自动控制原理/自动控制原理-第8讲-频域性能与控制器设计-acs08.md",
+      "slug": "自动控制原理-第8讲-频域性能与控制器设计-acs08",
+      "title": "自动控制原理：第 8 讲 频域性能与控制器设计",
+      "publishedAt": "2026-11-18",
+      "hash": "9806c9cfde5c3eb0972c4c7af10ec9b841883dd46ef72fdbe318b6f0667013bc"
+    },
+    {
+      "sourcePath": "blog/自动控制原理/自动控制原理-第9讲-频域校正与状态能控性-acs09.md",
+      "slug": "自动控制原理-第9讲-频域校正与状态能控性-acs09",
+      "title": "自动控制原理：第 9 讲 频域校正与状态能控性",
+      "publishedAt": "2026-11-19",
+      "hash": "735e1ede39f7004636303286df8d1565ce6ca6f9f52b819f859005a90cee46d7"
     },
     {
       "sourcePath": "blog/Opencode手撕代码/00-项目总览-project-overview-mscuwj2z.md",
@@ -969,174 +1144,6 @@
       "title": "可编程恒流信号源装置（TI杯赛道二）权威资料调研报告",
       "publishedAt": "2026-09-06",
       "hash": "f00d85a11722d190650fd16715da6d908e945abeb36623661b4d36459c901115"
-    },
-    {
-      "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第8讲-梯度下降法-opt1l08.md",
-      "slug": "人工智能的优化方法-第8讲-梯度下降法-opt1l08",
-      "title": "人工智能的优化方法：第 8 讲 梯度下降法",
-      "publishedAt": "2026-11-15",
-      "hash": "348bb78083ae2e43ca9e2fdc05d71ac3b453c74a118e525db4053d77795a389c"
-    },
-    {
-      "sourcePath": "blog/电力系统分析/电力系统分析-第13讲-暂态分析概述与同步发电机模型-pwrtr01.md",
-      "slug": "电力系统分析-第13讲-暂态分析概述与同步发电机模型-pwrtr01",
-      "title": "电力系统分析：第13讲 暂态分析概述与同步发电机模型",
-      "publishedAt": "2026-11-16",
-      "hash": "82f144f733d183e3db0a4e483391b172fcecb0144ac95e84aa721ae5ac3d2649"
-    },
-    {
-      "sourcePath": "blog/电力系统分析/电力系统分析-第4章-第11讲-有功功率与频率调整-pwr4l11.md",
-      "slug": "电力系统分析-第4章-第11讲-有功功率与频率调整-pwr4l11",
-      "title": "电力系统分析：第4章 第11讲 有功功率与频率调整",
-      "publishedAt": "2026-11-16",
-      "hash": "8924ca097fe47e14df4902de4340f07802feb49eabbc13673d312478cd77f86d"
-    },
-    {
-      "sourcePath": "blog/电力系统分析/电力系统分析-第4章-第12讲-经济运行与经济调度-pwr4l12.md",
-      "slug": "电力系统分析-第4章-第12讲-经济运行与经济调度-pwr4l12",
-      "title": "电力系统分析：第4章 第12讲 经济运行与经济调度",
-      "publishedAt": "2026-11-16",
-      "hash": "68d9af8d42e1e4dfba37dffbb5be02a1827e528b2a5037f9d8e430a7b655060c"
-    },
-    {
-      "sourcePath": "blog/电力电子/电力电子-第6讲-DC-AC逆变器与PWM-pe1l06.md",
-      "slug": "电力电子-第6讲-dc-ac逆变器与pwm-pe1l06",
-      "title": "电力电子：第 6 讲 DC-AC 逆变器与 PWM",
-      "publishedAt": "2026-11-18",
-      "hash": "33cae7671d1eb329655356170951ae4da46ea64d83bf5c2bc7889e8d169ae853"
-    },
-    {
-      "sourcePath": "blog/电力电子/电力电子-第7讲-缓冲电路与开关损耗-pe1l07.md",
-      "slug": "电力电子-第7讲-缓冲电路与开关损耗-pe1l07",
-      "title": "电力电子：第 7 讲 缓冲电路与开关损耗",
-      "publishedAt": "2026-11-18",
-      "hash": "5241e564fefb274b61ed0a723ff5f0f6a212a5a6f96e4c66faf3ed0329a7bf5d"
-    },
-    {
-      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第2讲-数学基础-bd02.md",
-      "slug": "大数据技术与应用-第2讲-数学基础-bd02",
-      "title": "大数据技术与应用：第 2 讲 数学基础",
-      "publishedAt": "2026-11-18",
-      "hash": "aed673c5eeb9c407234d1a03c2656e697d451574bf027c57d9af40dbc7fca0df"
-    },
-    {
-      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第3讲-分类与支持向量机及决策树-bd03.md",
-      "slug": "大数据技术与应用-第3讲-分类与支持向量机及决策树-bd03",
-      "title": "大数据技术与应用：第 3 讲 分类与支持向量机及决策树",
-      "publishedAt": "2026-11-18",
-      "hash": "a8b87c987f6076b692a3c8f797fc6a4748cfa18304ba939ffa92484ce9e184c1"
-    },
-    {
-      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第4讲-神经网络与反向传播-bd04.md",
-      "slug": "大数据技术与应用-第4讲-神经网络与反向传播-bd04",
-      "title": "大数据技术与应用：第 4 讲 神经网络与反向传播",
-      "publishedAt": "2026-11-18",
-      "hash": "ade5b2e7f199f3dbb17efabf5f4b750272bc7b6e53320fe62f1f644217d2aba0"
-    },
-    {
-      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第5讲-RNN与LSTM及图神经网络-bd05.md",
-      "slug": "大数据技术与应用-第5讲-rnn与lstm及图神经网络-bd05",
-      "title": "大数据技术与应用：第 5 讲 RNN与LSTM及图神经网络",
-      "publishedAt": "2026-11-18",
-      "hash": "7541c0c21e14cbe10d44899cad4c0344c5021d05a6bf18a12b855d4e8834d436"
-    },
-    {
-      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第6讲-Transformer与Attention-bd06.md",
-      "slug": "大数据技术与应用-第6讲-transformer与attention-bd06",
-      "title": "大数据技术与应用：第 6 讲 Transformer与Attention",
-      "publishedAt": "2026-11-18",
-      "hash": "f1bf04c00d430d67deecca44d8fd3f298a11206a061e742117d6e8e1d46cd872"
-    },
-    {
-      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第7讲-集成学习与随机森林-bd07.md",
-      "slug": "大数据技术与应用-第7讲-集成学习与随机森林-bd07",
-      "title": "大数据技术与应用：第 7 讲 集成学习与随机森林",
-      "publishedAt": "2026-11-18",
-      "hash": "bc3a70ff7a2c3cc87f4375acf7152ccc90f83b683b690f83f633fbb4fb5edcff"
-    },
-    {
-      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第8讲-聚类降维与生成模型-bd08.md",
-      "slug": "大数据技术与应用-第8讲-聚类降维与生成模型-bd08",
-      "title": "大数据技术与应用：第 8 讲 聚类降维与生成模型",
-      "publishedAt": "2026-11-18",
-      "hash": "28fb6ee583e160cedf60677e7019e2a7a64424cb4bdbda4ff051537ea1ddd7dd"
-    },
-    {
-      "sourcePath": "blog/自动控制原理/自动控制原理-第6讲-零极点校正与频率响应及Nyquist入门-acs06.md",
-      "slug": "自动控制原理-第6讲-零极点校正与频率响应及nyquist入门-acs06",
-      "title": "自动控制原理：第 6 讲 零极点校正与频率响应及 Nyquist 入门",
-      "publishedAt": "2026-11-18",
-      "hash": "962715fd9146fb5b90a82dd556cf53654256c294579be103f94c03328e8d8884"
-    },
-    {
-      "sourcePath": "blog/自动控制原理/自动控制原理-第7讲-Nyquist判据Bode图与稳定裕度-acs07.md",
-      "slug": "自动控制原理-第7讲-nyquist判据bode图与稳定裕度-acs07",
-      "title": "自动控制原理：第 7 讲 Nyquist 判据、Bode 图与稳定裕度",
-      "publishedAt": "2026-11-18",
-      "hash": "5dccba5b5043ac2e3a9ca1147b883c598bb1606540fa74ef7d2aa163668d7e5c"
-    },
-    {
-      "sourcePath": "blog/自动控制原理/自动控制原理-第8讲-频域性能与控制器设计-acs08.md",
-      "slug": "自动控制原理-第8讲-频域性能与控制器设计-acs08",
-      "title": "自动控制原理：第 8 讲 频域性能与控制器设计",
-      "publishedAt": "2026-11-18",
-      "hash": "9806c9cfde5c3eb0972c4c7af10ec9b841883dd46ef72fdbe318b6f0667013bc"
-    },
-    {
-      "sourcePath": "blog/自动控制原理/自动控制原理-第9讲-频域校正与状态能控性-acs09.md",
-      "slug": "自动控制原理-第9讲-频域校正与状态能控性-acs09",
-      "title": "自动控制原理：第 9 讲 频域校正与状态能控性",
-      "publishedAt": "2026-11-19",
-      "hash": "735e1ede39f7004636303286df8d1565ce6ca6f9f52b819f859005a90cee46d7"
-    },
-    {
-      "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第9讲-强化学习与Q学习-bd09.md",
-      "slug": "大数据技术与应用-第9讲-强化学习与q学习-bd09",
-      "title": "大数据技术与应用：第 9 讲 强化学习与 Q 学习",
-      "publishedAt": "2026-11-18",
-      "hash": "6ee989dbbf24ee7a9add06fec5a0c21c29c5d074e73a81c2c549905987c1396f"
-    },
-    {
-      "sourcePath": "blog/电力系统分析/电力系统分析-第14讲-派克方程与同步发电机模型简化-pwrtr02.md",
-      "slug": "电力系统分析-第14讲-派克方程与同步发电机模型简化-pwrtr02",
-      "title": "电力系统分析：第14讲 派克方程与同步发电机模型简化",
-      "publishedAt": "2026-11-23",
-      "hash": "13bb45322b544d10b4abee38d122d51bbb72db405071049ee141eed943ebc294"
-    },
-    {
-      "sourcePath": "blog/电力系统分析/电力系统分析-第15讲-同步发电机机端三相短路分析-pwrtr03.md",
-      "slug": "电力系统分析-第15讲-同步发电机机端三相短路分析-pwrtr03",
-      "title": "电力系统分析：第15讲 同步发电机机端三相短路分析",
-      "publishedAt": "2026-11-30",
-      "hash": "2ac6d244e9ad1d90eb8baf8775f0e2ed3d684528c02b6ebaa652f8422ebed898"
-    },
-    {
-      "sourcePath": "blog/自动控制原理/自动控制原理-第10讲-能观性结构分解与状态反馈-acs10.md",
-      "slug": "自动控制原理-第10讲-能观性结构分解与状态反馈-acs10",
-      "title": "自动控制原理：第 10 讲 能观性、结构分解与状态反馈",
-      "publishedAt": "2026-11-26",
-      "hash": "0b1e970789e4141c0e881f7b63a0e8af576c4795608c771b46385d32101ac072"
-    },
-    {
-      "sourcePath": "blog/自动控制原理/自动控制原理-第11讲-状态反馈设计积分控制与状态观测器-acs11.md",
-      "slug": "自动控制原理-第11讲-状态反馈设计积分控制与状态观测器-acs11",
-      "title": "自动控制原理：第 11 讲 状态反馈设计、积分控制与状态观测器",
-      "publishedAt": "2026-12-03",
-      "hash": "fb973eaf7dc15ab1ae0cd4c9377333f62f1004c195d0e366b0f5c1d425a304d8"
-    },
-    {
-      "sourcePath": "blog/电力系统分析/电力系统分析-第16讲-对称分量法与单相接地短路-pwrtr04.md",
-      "slug": "电力系统分析-第16讲-对称分量法与单相接地短路-pwrtr04",
-      "title": "电力系统分析：第16讲 对称分量法与单相接地短路",
-      "publishedAt": "2026-12-07",
-      "hash": "88c4b81d848f6193c117f15286bc734776d2b5090240ed21d77000d39eb409d7"
-    },
-    {
-      "sourcePath": "blog/电力系统分析/电力系统分析-第18讲-静态稳定分析-pwrtr06.md",
-      "slug": "电力系统分析-第18讲-静态稳定分析-pwrtr06",
-      "title": "电力系统分析：第18讲 静态稳定分析",
-      "publishedAt": "2026-12-21",
-      "hash": "ce2e669dc9922236fefa38602d7b9d099ee35b2f0e8e19f065461a0672933bdc"
     }
   ]
 }

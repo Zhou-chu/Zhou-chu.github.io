@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Obsidian",
-  "noteCount": 163,
-  "assetCount": 1241,
+  "noteCount": 177,
+  "assetCount": 628,
   "notes": [
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第2讲-数学基础-bd02.md",
@@ -82,6 +82,20 @@
       "hash": "513e038d4ac00e48b81db1425efbb2c64fa5bcbe87e950a2db2d5d37348cfe3b"
     },
     {
+      "sourcePath": "blog/电力电子/电力电子-第10讲-电力传动中的负载折算与电机选型-pe1l10.md",
+      "slug": "电力电子-第10讲-电力传动中的负载折算与电机选型-pe1l10",
+      "title": "电力电子：第 10 讲 电力传动中的负载折算与电机选型",
+      "publishedAt": "2026-12-13",
+      "hash": "c3085b658fe65e4f49a5cf1ad65accde6840bd1282cc0f3ae4602a30d565de27"
+    },
+    {
+      "sourcePath": "blog/电力电子/电力电子-第11讲-直流电机调速与双闭环控制-pe1l11.md",
+      "slug": "电力电子-第11讲-直流电机调速与双闭环控制-pe1l11",
+      "title": "电力电子：第 11 讲 直流电机调速与双闭环控制",
+      "publishedAt": "2026-12-13",
+      "hash": "ce4efa1588ff1ee54aa2fc5c08ee1304d7e5cb1fe74e5e06e9b097006861d900"
+    },
+    {
       "sourcePath": "blog/电力电子/电力电子-第12讲-异步电机变频调速与矢量控制-pe1l12.md",
       "slug": "电力电子-第12讲-异步电机变频调速与矢量控制-pe1l12",
       "title": "电力电子：第 12 讲 异步电机变频调速与矢量控制",
@@ -138,6 +152,20 @@
       "hash": "5241e564fefb274b61ed0a723ff5f0f6a212a5a6f96e4c66faf3ed0329a7bf5d"
     },
     {
+      "sourcePath": "blog/电力电子/电力电子-第8讲-功率器件的驱动与保护-pe1l08.md",
+      "slug": "电力电子-第8讲-功率器件的驱动与保护-pe1l08",
+      "title": "电力电子：第 8 讲 功率器件的驱动与保护",
+      "publishedAt": "2026-12-13",
+      "hash": "d28d4f65988a80b6c0d3e2779fabdab6c7752895e60dca570d1c8ad2a2e030c6"
+    },
+    {
+      "sourcePath": "blog/电力电子/电力电子-第9讲-开关电源与隔离型dc-dc变换器-pe1l09.md",
+      "slug": "电力电子-第9讲-开关电源与隔离型dc-dc变换器-pe1l09",
+      "title": "电力电子：第 9 讲 开关电源与隔离型 DC-DC 变换器",
+      "publishedAt": "2026-12-13",
+      "hash": "f3fc19f5a3df6405a78cb08e10cb6ee0a48c715521258be8246e147989226b44"
+    },
+    {
       "sourcePath": "blog/电力电子/电力电子-宽禁带功率半导体器件综述-SiC与GaN-wbg01.md",
       "slug": "宽禁带功率半导体器件综述-sic与gan-wbg01",
       "title": "宽禁带功率半导体器件综述 Digest：SiC 与 GaN",
@@ -177,7 +205,14 @@
       "slug": "电力系统分析-第16讲-对称分量法与单相接地短路-pwrtr04",
       "title": "电力系统分析：第16讲 对称分量法与单相接地短路",
       "publishedAt": "2026-12-07",
-      "hash": "88c4b81d848f6193c117f15286bc734776d2b5090240ed21d77000d39eb409d7"
+      "hash": "ad662912049afd87e3cce924995991dfe904338a4560386d9cf30545096dbe4a"
+    },
+    {
+      "sourcePath": "blog/电力系统分析/电力系统分析-第17讲-两相短路与非全相运行-pwrtr05.md",
+      "slug": "电力系统分析-第17讲-两相短路与非全相运行-pwrtr05",
+      "title": "电力系统分析：第17讲 两相短路与非全相运行",
+      "publishedAt": "2026-12-14",
+      "hash": "81e2015766b75d603ee67ccc8ae632ed86091566e872feb63661ca9d89bd5021"
     },
     {
       "sourcePath": "blog/电力系统分析/电力系统分析-第18讲-静态稳定分析-pwrtr06.md",
@@ -348,6 +383,34 @@
       "hash": "a69808fe3d8e7c33aa6858bd772bdef03cdcb2674766042b41776166748eb221"
     },
     {
+      "sourcePath": "blog/计算机系统概论/计算机系统概论-第10讲-虚存.md",
+      "slug": "ics-10-virtual-memory",
+      "title": "计算机系统概论（十）：虚存——页表、快表与写时复制",
+      "publishedAt": "2026-12-14",
+      "hash": "2a4d898d93901d46690b565e383be8f4fbb6b8a788d77e9607fa27c9df3e018e"
+    },
+    {
+      "sourcePath": "blog/计算机系统概论/计算机系统概论-第11讲-动态内存分配.md",
+      "slug": "ics-11-dynamic-memory-allocation",
+      "title": "计算机系统概论（十一）：动态内存分配——隐式空闲链表与边界标记",
+      "publishedAt": "2026-12-14",
+      "hash": "07681feea63c0a4e398f1b2cd23be7b60a7a45fe4b609fafda7e1cefaf2e3020"
+    },
+    {
+      "sourcePath": "blog/计算机系统概论/计算机系统概论-第12讲-异常控制流.md",
+      "slug": "ics-12-exceptional-control-flow",
+      "title": "计算机系统概论（十二）：异常控制流——进程、fork 与程序加载",
+      "publishedAt": "2026-12-14",
+      "hash": "3c6f554c59fe2c573d2644cac4760858933a10d30776c7d0b6be7eed16747f85"
+    },
+    {
+      "sourcePath": "blog/计算机系统概论/计算机系统概论-第13讲-信号处理.md",
+      "slug": "ics-13-signals",
+      "title": "计算机系统概论（十三）：信号处理——后台任务、竞态与非本地跳转",
+      "publishedAt": "2026-12-14",
+      "hash": "074089c44ed70bf6cfad0c71f6f7f80525edb01ba615593a989f85d191be12a4"
+    },
+    {
       "sourcePath": "blog/计算机系统概论/计算机系统概论-第1讲-课程引言.md",
       "slug": "ics-01-intro",
       "title": "计算机系统概论（一）：课程引言——从一行 C 代码到一个进程的一生",
@@ -439,6 +502,27 @@
       "hash": "7d633d01683931b44799c9e1ef52d4ec1345c692ff59071929718dc9d5c8a660"
     },
     {
+      "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第10讲-加速一阶方法-opt1l10.md",
+      "slug": "人工智能的优化方法-第10讲-加速一阶方法-opt1l10",
+      "title": "人工智能的优化方法：第 10 讲 加速一阶方法",
+      "publishedAt": "2026-12-13",
+      "hash": "9993f9d0aa2c4759f509a7c292972b2fe6ea1257a9326647835c106320ef8d0f"
+    },
+    {
+      "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第11讲-坐标下降法-opt1l11.md",
+      "slug": "人工智能的优化方法-第11讲-坐标下降法-opt1l11",
+      "title": "人工智能的优化方法：第 11 讲 坐标下降法",
+      "publishedAt": "2026-12-13",
+      "hash": "739aa249bf9a3bbab11c0f45197aadb3953262ba56058d4326dbee1a115c3b73"
+    },
+    {
+      "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第12讲-交替方向乘子法-opt1l12.md",
+      "slug": "人工智能的优化方法-第12讲-交替方向乘子法-opt1l12",
+      "title": "人工智能的优化方法：第 12 讲 交替方向乘子法",
+      "publishedAt": "2026-12-13",
+      "hash": "905fb21230e8768c0710b87aca8dd4ec7510b03310d2c46bc9f5534ed4413a72"
+    },
+    {
       "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第1讲-优化问题建模与LASSO-opt1l01.md",
       "slug": "人工智能的优化方法-第1讲-优化问题建模与lasso-opt1l01",
       "title": "人工智能的优化方法：第 1 讲 优化问题建模、压缩感知与收敛速度",
@@ -493,6 +577,13 @@
       "title": "人工智能的优化方法：第 8 讲 梯度下降法",
       "publishedAt": "2026-11-15",
       "hash": "348bb78083ae2e43ca9e2fdc05d71ac3b453c74a118e525db4053d77795a389c"
+    },
+    {
+      "sourcePath": "blog/人工智能的优化方法/人工智能的优化方法-第9讲-邻近梯度法-opt1l09.md",
+      "slug": "人工智能的优化方法-第9讲-邻近梯度法-opt1l09",
+      "title": "人工智能的优化方法：第 9 讲 邻近梯度法",
+      "publishedAt": "2026-12-13",
+      "hash": "acc4db1cf6b7dd243c5d9176f1bccc743690693f4bb11d7a537b5963a9eab3cc"
     },
     {
       "sourcePath": "blog/人工智能的优化方法/chapter-1-vector-spaces-msn1gxzx.md",
@@ -646,14 +737,21 @@
       "slug": "自动控制原理-第10讲-能观性结构分解与状态反馈-acs10",
       "title": "自动控制原理：第 10 讲 能观性、结构分解与状态反馈",
       "publishedAt": "2026-11-26",
-      "hash": "0b1e970789e4141c0e881f7b63a0e8af576c4795608c771b46385d32101ac072"
+      "hash": "520acfe12d15cb5996b8fc407458a760867ac956c9fd76b323a078f0ddbcefc7"
     },
     {
       "sourcePath": "blog/自动控制原理/自动控制原理-第11讲-状态反馈设计积分控制与状态观测器-acs11.md",
       "slug": "自动控制原理-第11讲-状态反馈设计积分控制与状态观测器-acs11",
       "title": "自动控制原理：第 11 讲 状态反馈设计、积分控制与状态观测器",
       "publishedAt": "2026-12-03",
-      "hash": "fb973eaf7dc15ab1ae0cd4c9377333f62f1004c195d0e366b0f5c1d425a304d8"
+      "hash": "168b356cfa7dfe0b7f2ee0f6b21fba0762cc1aed25ebc3815fc1a19fc6651f61"
+    },
+    {
+      "sourcePath": "blog/自动控制原理/自动控制原理-第12讲-数字控制系统与精确离散化-acs12.md",
+      "slug": "自动控制原理-第12讲-数字控制系统与精确离散化-acs12",
+      "title": "自动控制原理：第 12 讲 数字控制系统与精确离散化",
+      "publishedAt": "2026-12-14",
+      "hash": "e3902d83f41c757c4ea41ba8a6c9208fbab00f7f1277f8da0d70c7bf4fdc594e"
     },
     {
       "sourcePath": "blog/自动控制原理/自动控制原理-第1讲-绪论与系统的数学模型-acs01.md",
@@ -702,21 +800,21 @@
       "slug": "自动控制原理-第7讲-nyquist判据bode图与稳定裕度-acs07",
       "title": "自动控制原理：第 7 讲 Nyquist 判据、Bode 图与稳定裕度",
       "publishedAt": "2026-11-18",
-      "hash": "5dccba5b5043ac2e3a9ca1147b883c598bb1606540fa74ef7d2aa163668d7e5c"
+      "hash": "3cd3c708e373897c0c6e7d2573fcde6750eb98b1da9abe2eecc5104d819278b1"
     },
     {
       "sourcePath": "blog/自动控制原理/自动控制原理-第8讲-频域性能与控制器设计-acs08.md",
       "slug": "自动控制原理-第8讲-频域性能与控制器设计-acs08",
       "title": "自动控制原理：第 8 讲 频域性能与控制器设计",
       "publishedAt": "2026-11-18",
-      "hash": "9806c9cfde5c3eb0972c4c7af10ec9b841883dd46ef72fdbe318b6f0667013bc"
+      "hash": "d1b56c5100f957f71f1018984d71a4d24d78065147a13b3585a6f0700b92d04f"
     },
     {
       "sourcePath": "blog/自动控制原理/自动控制原理-第9讲-频域校正与状态能控性-acs09.md",
       "slug": "自动控制原理-第9讲-频域校正与状态能控性-acs09",
       "title": "自动控制原理：第 9 讲 频域校正与状态能控性",
       "publishedAt": "2026-11-19",
-      "hash": "735e1ede39f7004636303286df8d1565ce6ca6f9f52b819f859005a90cee46d7"
+      "hash": "3e0495b38a9ea6daeaa2a4f00222f632f2a78a515d026b2acf501e3aa567a8ad"
     },
     {
       "sourcePath": "blog/Opencode手撕代码/00-项目总览-project-overview-mscuwj2z.md",

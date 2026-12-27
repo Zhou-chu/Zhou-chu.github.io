@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Obsidian",
   "noteCount": 177,
-  "assetCount": 682,
+  "assetCount": 732,
   "notes": [
     {
       "sourcePath": "blog/大数据技术与应用/大数据技术与应用-第2讲-数学基础-bd02.md",
@@ -86,84 +86,84 @@
       "slug": "电力电子-第10讲-电力传动中的负载折算与电机选型-pe1l10",
       "title": "电力电子：第 10 讲 电力传动中的负载折算与电机选型",
       "publishedAt": "2026-12-13",
-      "hash": "1a2df76eeb6100a8e2fadd28c37b95d931713e702fb17426e7f9b4c52a695940"
+      "hash": "53c851c2aa63fccbb5075aaaf53cd38038fa0072dcebced27a6175390c0852a4"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第11讲-直流电机调速与双闭环控制-pe1l11.md",
       "slug": "电力电子-第11讲-直流电机调速与双闭环控制-pe1l11",
       "title": "电力电子：第 11 讲 直流电机调速与双闭环控制",
       "publishedAt": "2026-12-13",
-      "hash": "8e48111d4f0fd8f29cb2c220066c217529fc6ba2479c846d6c5e33d38c76b8df"
+      "hash": "738f85e968794e64a9a4941a4b677ecfdbba5f35f8f4955ec97cde2e832342e9"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第12讲-异步电机变频调速与矢量控制-pe1l12.md",
       "slug": "电力电子-第12讲-异步电机变频调速与矢量控制-pe1l12",
       "title": "电力电子：第 12 讲 异步电机变频调速与矢量控制",
       "publishedAt": "2026-12-22",
-      "hash": "1c309139d65cccff5f8294e6f7d4a1bb39ae5f000ad3bbb0f8643420ce4cd7b3"
+      "hash": "ada71b94d371380902df09d14489f381b3884742f1f517c53d5986881522cc18"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第1讲-Introduction-导论-pe1l01.md",
       "slug": "电力电子-第1讲-introduction-导论-pe1l01",
       "title": "电力电子：第 1 讲 Introduction（导论）学习笔记",
       "publishedAt": "2026-09-15",
-      "hash": "2eb8d40d2f1198eae69bddef316e4a674406892949bcff0b406c614282fed65c"
+      "hash": "a278bdcbbefb478b00e5f79bcfe376f45e9cd2566e05f9be08ef9dd39ee5a10e"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第2讲-功率器件-Power-Devices-pe1l02.md",
       "slug": "电力电子-第2讲-功率器件-power-devices-pe1l02",
       "title": "电力电子：第 2 讲 功率器件（Power Devices）学习笔记",
       "publishedAt": "2026-09-29",
-      "hash": "2cd6a7c08db776773ed9e4d375223af54450bd9a2c1c57a9e75533117788b7f2"
+      "hash": "a590cb99c47c2434767e9140f2a660abea0f3c9cd18142270dc4b38fb04acd7e"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第2章-二极管整流器-AC-DC学习笔记.md",
       "slug": "电力电子-第2章-二极管整流器-ac-dc-acdc02",
       "title": "电力电子：第 3 讲 二极管整流器（Diode Rectifiers）学习笔记",
       "publishedAt": "2026-09-22",
-      "hash": "86aedc9c09a16e4aa2527f4f99519b6327ff92e5abd9b4a2118c49cd77247b0d"
+      "hash": "62f9e61ae60e6927e853aa260a48d61cc42972651fd6a006782467ffb1ac80f0"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第4讲-晶闸管可控整流-AC-DC-pe1l04.md",
       "slug": "电力电子-第4讲-晶闸管可控整流-ac-dc-pe1l04",
       "title": "电力电子：第 4 讲 晶闸管 AC-DC 变换器（Thyristor AC-DC Converters）学习笔记",
       "publishedAt": "2026-09-29",
-      "hash": "90b711bb144227f2d52a5d82a3111837a8a50437caf027097b9b77bf1bd2435f"
+      "hash": "d6a3b7c9f280ddf0166711c181d35d7562ce8c73954a26968ddc7bce48eb56fd"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第5讲-直流斩波器-DC-DC-pe1l05.md",
       "slug": "电力电子-第5讲-直流斩波器-dc-dc-pe1l05",
       "title": "电力电子：第 5 讲 DC-DC 变换器（直流斩波器）学习笔记",
       "publishedAt": "2026-10-20",
-      "hash": "2fd131f25657e61db284a3c012e0da00955651479be9eb081ea8ead5534407a4"
+      "hash": "4d20c38a218aebc9a163a3d0ed03c815307ac0fe43a9e30426fd24c41af80f62"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第6讲-DC-AC逆变器与PWM-pe1l06.md",
       "slug": "电力电子-第6讲-dc-ac逆变器与pwm-pe1l06",
       "title": "电力电子：第 6 讲 DC-AC 逆变器与 PWM",
       "publishedAt": "2026-11-18",
-      "hash": "c2ceacddf59f9d228167b0a7272d3892459e5c839d98c17fae3cb62bf24ae1ee"
+      "hash": "95d4176812456d6cf2ac317626dba7ea315b39b393800a5632876592d0fa70fc"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第7讲-缓冲电路与开关损耗-pe1l07.md",
       "slug": "电力电子-第7讲-缓冲电路与开关损耗-pe1l07",
       "title": "电力电子：第 7 讲 缓冲电路与开关损耗",
       "publishedAt": "2026-11-18",
-      "hash": "2f6ae2b2306812e34ba1b99f551a55cc9ef1e08be75cd11d1784eeea74a085d2"
+      "hash": "3317695d64b898b69a55fc572dbbb14be4a8270bfda6179c8efdd5a7a9f34060"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第8讲-功率器件的驱动与保护-pe1l08.md",
       "slug": "电力电子-第8讲-功率器件的驱动与保护-pe1l08",
       "title": "电力电子：第 8 讲 功率器件的驱动与保护",
       "publishedAt": "2026-12-13",
-      "hash": "859fa939d8b873eac43eae24cbf8556cfaf71382766bdd1aa7319346219411bf"
+      "hash": "3e9342a88182acc941e46b6453461d8524ebb510d426f81b23118d2091e32125"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-第9讲-开关电源与隔离型dc-dc变换器-pe1l09.md",
       "slug": "电力电子-第9讲-开关电源与隔离型dc-dc变换器-pe1l09",
       "title": "电力电子：第 9 讲 开关电源与隔离型 DC-DC 变换器",
       "publishedAt": "2026-12-13",
-      "hash": "770a35e2d65cffbc20983e7df26f5a31c97258220c9116f907c2c866fcf50a2b"
+      "hash": "b587b310473cda6b3f7dcfaa084c40e5d2d3d98709bb959c5500287265ddada4"
     },
     {
       "sourcePath": "blog/电力电子/电力电子-宽禁带功率半导体器件综述-SiC与GaN-wbg01.md",
